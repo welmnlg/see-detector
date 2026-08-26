@@ -250,6 +250,62 @@ class SEETrafficRunner:
                 
         return False
 
+    def _print_raw_traffic_log(self, entry, headers, post_data):
+        """
+        Print a raw, tcpdump-style HTTP traffic log to stdout in real-time.
+        This is for demo/monitoring purposes and does not affect data capture logic.
+        """
+        try:
+            self._traffic_log_counter = getattr(self, "_traffic_log_counter", 0) + 1
+            ts        = entry.get("timestamp", "")
+            method    = entry.get("method", "?")
+            url       = entry.get("url", "")
+            domain    = entry.get("domain", "")
+            source    = entry.get("source", "Unknown")
+            scenario  = entry.get("scenario", "?")
+            is_unauth = entry.get("is_unauthorized_domain", False)
+            resource  = entry.get("resource_type", "")
+
+            # Shorten URL for display
+            display_url = url if len(url) <= 90 else url[:87] + "..."
+
+            # Status flag
+            status_flag = "[!!!] UNAUTHORIZED" if is_unauth else "[ OK] Authorized"
+
+            # Separator
+            sep = "=" * 72
+            print(f"\n{sep}")
+            print(f"  #{self._traffic_log_counter:03d} | {ts} | Skenario: {scenario}")
+            print(f"  {status_flag}")
+            print(f"  {method} {display_url}")
+            print(f"  Sumber : {source}")
+            print(f"  Domain : {domain}")
+            print(f"  Tipe   : {resource}")
+
+            # Print relevant headers
+            if headers:
+                printed_any = False
+                for hkey in ("content-type", "origin", "referer", "x-extension-id",
+                             "user-agent", "cookie", "authorization"):
+                    val = headers.get(hkey, "")
+                    if val:
+                        if not printed_any:
+                            print("  --- Headers ---")
+                            printed_any = True
+                        val_display = val[:120] + "..." if len(val) > 120 else val
+                        print(f"  {hkey}: {val_display}")
+
+            # Print payload preview
+            if post_data and post_data.strip():
+                payload_display = post_data[:300] + "..." if len(post_data) > 300 else post_data
+                print(f"  --- Payload ({len(post_data)} bytes) ---")
+                print(f"  {payload_display}")
+
+            print(sep)
+
+        except Exception:
+            pass  # Never let logging break the main capture flow
+
     def _generate_evidence(self, entry):
         """Auto-generate a human-readable evidence summary string."""
         try:
@@ -498,6 +554,10 @@ class SEETrafficRunner:
             }
             
             entry["evidence_summary"] = self._generate_evidence(entry)
+
+            # --- RAW TRAFFIC LOG (tcpdump-style) ---
+            self._print_raw_traffic_log(entry, headers, post_data)
+
             self._captured_traffic.append(entry)
             
         except Exception as e:
@@ -532,6 +592,10 @@ class SEETrafficRunner:
                 "document_url": "",
             }
             entry["evidence_summary"] = self._generate_evidence(entry)
+
+            # --- RAW TRAFFIC LOG (tcpdump-style) ---
+            self._print_raw_traffic_log(entry, {}, "")
+
             self._captured_traffic.append(entry)
             
             # Also listen to sent frames
