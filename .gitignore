@@ -21,6 +21,7 @@ results/
 output/
 
 # Heavy Dynamic Files
+dynamic/test_browser_profile/
 dynamic/browsers/
 dynamic/chrome_stats_profile/
 dynamic/*.json
