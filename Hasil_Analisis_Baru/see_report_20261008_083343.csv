@@ -1,0 +1,32 @@
+extension_id,name,version,risk_level,risk_level_id,risk_score,see_categories,permissions_count,sensitive_perms_count,http_api_total,external_domains,has_wildcard_cs,analyzed_at
+acnonhmkejidodnppipkffhfjbfiogha,My Doodle,1.1.7,LOW,AMAN,10,,1,1,0,205,False,2026-10-08T08:32:49
+bfafldbloncllehfiaflmmjhohiobfmo,csTimer+,1.4.1,MEDIUM,MENENGAH,40,"UReq,UProf",0,0,1,5,False,2026-10-08T08:32:52
+boapjdphamdkfjfdibbdpcemcdncfhjf,"GradeTransferer - Transfer, Scale & Sort Grades | Save Time, Reduce Errors",3.2.0,HIGH,RENTAN,95,"UReq,UProf,CE,HH",5,4,43,17,True,2026-10-08T08:32:55
+cdnapgfjopgaggbmfgbiinmmbdcglnam,OpenDyslexic for Chrome,2026.7.29,MEDIUM,MENENGAH,35,LF,2,2,0,11,True,2026-10-08T08:32:55
+daabpdmgkghdbfljmeahnplkcldbeefg,Annotations Restored for YouTube™,1.2.1,MEDIUM,MENENGAH,50,"UReq,UProf,UDown",1,2,2,6,False,2026-10-08T08:32:55
+ddkogamcapjjcjpeapeagfklmaodgagk,Telegram Video Downloader - TVDownloader,1.3.2,LOW,AMAN,30,"UReq,UProf",2,2,11,13,False,2026-10-08T08:32:59
+ehomdgjhgmbidokdgicgmdiedadncbgf,GMass: Powerful mail merge for Gmail,6.0.46,LOW,AMAN,30,"UReq,UProf",0,0,141,37,False,2026-10-08T08:33:02
+ekjhggmngmlemlalphejlafdmldloanb,TrustBuilder Backup,3.2.0,LOW,AMAN,10,UReq,4,3,2,0,True,2026-10-08T08:33:03
+fonfeflegdnbhkfefemcgbdokiinjilg,ChatReplay,0.4.4,LOW,AMAN,0,,3,2,0,1,False,2026-10-08T08:33:03
+gbbnddjfcllebfcnihfgmdplgaiejepc,Subscribe RSS Feeds in Feedly,1.6.0,LOW,AMAN,0,,2,1,0,3,True,2026-10-08T08:33:03
+gcplhmogdjioeaenmehmapbdonklmdnc,Fleeting Notes,0.11.2,HIGH,RENTAN,85,"UReq,UProf,LF,CLE",4,2,15,14,True,2026-10-08T08:33:08
+hbhjcmcbihinkdghhbhcgoediddnimdp,WEBZEN Starter,1.8.0,LOW,AMAN,0,,1,1,0,0,False,2026-10-08T08:33:08
+hgeljhfekpckiiplhkigfehkdpldcggm,Auto Refresh Plus | Page Monitor,9.2.0,MEDIUM,MENENGAH,45,CE,12,4,29,30,False,2026-10-08T08:33:10
+hmdmhilocobgohohpdpolmibjklfgkbi,Odoo Debug,5.1,LOW,AMAN,0,,1,1,0,0,True,2026-10-08T08:33:10
+ibbpaphbbbabnmmllpdlmcfihhkahgai,CocoShot: Screenshot & Screen Recorder,1.41,HIGH,RENTAN,95,"UReq,UProf,CE,UDown",5,6,89,661,False,2026-10-08T08:33:32
+ibkclpciafdglkjkcibmohobjkcfkaef,META SEO inspector,3.11.2,MEDIUM,MENENGAH,40,"UReq,UProf",3,2,7,22,True,2026-10-08T08:33:33
+iggpfpnahkgpnindfkdncknoldgnccdg,Looper for YouTube,5.18.2,HIGH,RENTAN,65,"UReq,UProf,CE",1,1,2,3,False,2026-10-08T08:33:33
+ihlcfcchhdcelhnganmnchjjcmpicddi,ARSENAL,2026.7.1,LOW,AMAN,0,,0,0,0,2,False,2026-10-08T08:33:33
+jomhcfmjbfkigcepcfkcpknnppmdopmc,Google Translate Plus AI,2.0.11.5,MEDIUM,MENENGAH,60,"UProf,CLE",2,2,12,12,False,2026-10-08T08:33:36
+kabafodfnabokkkddjbnkgbcbmipdlmb,"Tasks for Canvas – now supporting Blackboard, D2L Brightspace",1.6.4,HIGH,RENTAN,75,"UReq,UProf,CE",1,1,5,15,True,2026-10-08T08:33:36
+kdappijekicdbempkjaahnnmkookhfnj,Steam Artwork Hub Essentials,1.0.6,LOW,AMAN,10,UReq,0,0,2,4,False,2026-10-08T08:33:36
+kdgpnlmocdpeckamipkkdblnfcpkgbno,VeloViewer Strava Plugin,1.49,LOW,AMAN,20,UReq,0,0,5,3,False,2026-10-08T08:33:37
+kicmpbbbloliabpbfkfcmflbmlcakeck,ClickFix Block,0.0.9.43,MEDIUM,MENENGAH,60,"UReq,UProf,CLE",2,2,2,3,True,2026-10-08T08:33:37
+kinfihfgknmecicjmadebldjeknakbpj,Mouse Cursor - Custom Cursor,4.2.4,LOW,AMAN,10,,3,1,0,7,True,2026-10-08T08:33:38
+lodcanccmfbpjjpnngindkkmiehimile,Control Panel for YouTube,1.36.0,HIGH,RENTAN,65,"UReq,UProf,CE",1,1,2,6,False,2026-10-08T08:33:38
+mfcbionkkeneafiinickfojmcalhflgf,HTML Snipper,0.0.2,LOW,AMAN,0,,0,0,0,1,True,2026-10-08T08:33:39
+mpkkcddegpblmobincjkbpgfcbejjbcp,FACEIT FORECAST,2.0.2,HIGH,RENTAN,95,"UReq,UProf,CE,CLE",1,2,10,12,False,2026-10-08T08:33:39
+npapjbliocdhineglcjkmmmaddpgeono,Document Preview Exporter for Google Drive,1.5.0,LOW,AMAN,20,UReq,1,1,3,8,False,2026-10-08T08:33:40
+odfaaonbinobeomfaaepmjjhodelkkke,Porn Blocker,2.0.23,MEDIUM,MENENGAH,60,"UReq,UProf,HH",1,1,5,17,True,2026-10-08T08:33:41
+okpndnhlmanejgfjlkpmgnebmeehakik,Lingopie: Learn Languages With TV Shows & Movies,1.78.76,HIGH,RENTAN,75,"UReq,UProf,CE",2,2,28,29,False,2026-10-08T08:33:42
+pihphjfnfjmdbhakhjifipfdgbpenobg,DocsAfterDark,2.0.2,LOW,AMAN,0,,2,2,0,3,False,2026-10-08T08:33:43

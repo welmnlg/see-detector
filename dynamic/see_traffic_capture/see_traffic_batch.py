@@ -259,7 +259,7 @@ def setup_profile(profile_dir):
             user_data_dir=profile_dir,
             headless=False,
             channel="chrome",
-            ignore_default_args=["--enable-automation"],
+            ignore_default_args=["--enable-automation", "--disable-background-networking"],
             args=[
                 '--disable-blink-features=AutomationControlled',
                 '--disable-infobars',

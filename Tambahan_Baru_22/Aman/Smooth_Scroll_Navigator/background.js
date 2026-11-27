@@ -1,0 +1,1 @@
+console.log('[Smooth Scroll] Ready.');

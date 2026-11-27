@@ -1,0 +1,1 @@
+extension_id,extension_name,timestamp,scenario,source,origin,method,url,domain,resource_type,post_data_preview,request_headers_json,is_extension_initiated,is_unauthorized_domain,initiator_url,frame_url,host_permissions,content_script_matches,evidence_summary

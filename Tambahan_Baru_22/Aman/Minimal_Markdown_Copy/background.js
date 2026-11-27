@@ -1,0 +1,1 @@
+console.log('[Markdown Formatter] Service worker ready.');

@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Eye Care 20-20-20 & Ergonomics Reminder",
+  "version": "1.0.0",
+  "description": "Gentle interval reminders to reduce eye strain and promote screen ergonomics.",
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

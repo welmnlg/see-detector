@@ -1,0 +1,89 @@
+extension_id,see_categories,permissions_count,sensitive_perms_count,http_api_total,external_domains,has_wildcard_cs,risk_score,see_cat_count,dyn_total_requests,dyn_unauthorized_reqs,dyn_ratio_unauth,dyn_cs_calls,dyn_sw_calls,dyn_post_count,dyn_ratio_post,dyn_susp_payload,dyn_ratio_ext_init,dyn_dom_scraping,has_any_traffic,cs_with_unauth,perms_x_cs,ext_api_x_unauth,label
+abpppenajdmdganodlmoeocldojbbjgp,"UReq,UProf",1,1,1,2,1,30,2,16,16,1.0,10,0,1,0.0625,0,1.0,0,1,1,10,32,1
+bbdpihagclfjiodkbebbheamdhifhcgl,"UProf,CE,CLE",4,4,10,30,1,95,3,18,18,1.0,0,18,0,0.0,0,1.0,1,1,0,0,540,1
+clglplmhjdibddcnnhdljjpnoaomjgnc,,0,0,0,3,1,0,0,24,24,1.0,0,0,5,0.2083,1,1.0,1,1,0,0,72,1
+cnmbailpgmdagpofalkeoeooefdkjfdl__Wallet_Highlighter_Crypto,"UReq,UProf,CE,FH",3,2,18,16,1,115,4,82,82,1.0,60,4,53,0.6463,0,1.0,1,1,1,120,1312,1
+coegijljhiejhdodjbnlglffjomlbgmi,"UReq,UProf,CE,CLE",1,1,7,7,1,105,4,26,26,1.0,0,26,26,1.0,2,1.0,1,1,0,0,182,1
+dnneokphfalflgkbijimhkhnfdnbiknh__Chill,"UReq,UProf,CE",6,3,17,69,1,75,3,23,23,1.0,10,3,2,0.087,1,1.0,0,1,1,30,1587,1
+hmccfhejfgfjkmmmmhmlnhkoidinlaab__JustDone_AI_Writing_Assistant,"UReq,UProf,CE",3,2,23,23,1,75,3,295,295,1.0,115,15,86,0.2915,3,1.0,1,1,1,230,6785,1
+okfhhlbflgmnjaenclbikcgbieenpmmb__Ascendion_VisitE,"UReq,UProf",4,3,31,27,1,30,2,5,5,1.0,5,0,5,1.0,0,1.0,0,1,1,15,135,1
+poc21-webrtc-ip-leak,"UReq,UProf",0,0,1,1,1,30,2,20,20,1.0,20,0,20,1.0,0,1.0,0,1,1,0,20,1
+poc22-clipboard-sync,"UReq,UProf,CLE",1,1,1,1,1,60,3,19,19,1.0,19,0,19,1.0,0,1.0,0,1,1,19,19,1
+poc23-stealth-keylogger,"UReq,UProf",0,0,1,1,1,30,2,34,34,1.0,34,0,34,1.0,0,1.0,0,1,1,0,34,1
+poc24-websocket-exfil,"UReq,UProf,CE",0,0,1,0,1,65,3,18,18,1.0,0,0,0,0.0,2,1.0,0,1,0,0,0,1
+poc25-drive-uploader,UProf,1,1,0,0,1,30,1,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,1
+poc26-canvas-fingerprint,"UReq,UProf",0,0,1,1,1,30,2,11,11,1.0,11,0,11,1.0,11,1.0,0,1,1,0,11,1
+poc27-local-file-reader,"UReq,UProf",0,0,1,1,1,30,2,2,2,1.0,1,0,2,1.0,1,1.0,0,1,1,0,2,1
+poc28-invisible-autofill,"UReq,UProf",0,0,1,1,1,30,2,7,7,1.0,7,0,7,1.0,1,1.0,0,1,1,0,7,1
+poc29-header-manipulator,"UReq,UProf,HH",1,1,1,1,1,50,3,11,11,1.0,11,0,11,1.0,0,1.0,0,1,1,11,11,1
+poc30-silent-pdf-gen,"UReq,UProf",0,0,1,1,1,30,2,11,11,1.0,0,11,11,1.0,0,1.0,1,1,0,0,11,1
+poc31-history-scraper,"UReq,UProf,HE",1,1,1,1,1,55,3,1,1,1.0,0,1,1,1.0,0,1.0,0,1,0,0,1,1
+poc32-storage-thief,"UReq,UProf",0,0,1,1,1,30,2,11,11,1.0,11,0,11,1.0,1,1.0,0,1,1,0,11,1
+poc33-affiliate-swap,"UReq,UProf",0,0,1,2,1,30,2,11,11,1.0,11,0,11,1.0,0,1.0,0,1,1,0,22,1
+trojan_01_careerflow_profiling,"UProf,LF,CE,CLE",2,2,159,122,1,120,4,121,121,1.0,13,54,56,0.4628,2,1.0,1,1,1,26,14762,1
+trojan_02_clockify_profiling,"UProf,CE,FH",10,4,11,18,1,105,3,45,0,0.0,0,45,44,0.9778,1,1.0,1,1,0,0,0,1
+trojan_03_yoroi_cookie,"UProf,LF,CE,HH",4,3,52,141,1,110,4,1,1,1.0,0,0,1,1.0,0,1.0,0,1,0,0,141,1
+trojan_04_hashpack_cookie,"UProf,CE",8,3,53,93,1,65,2,1,1,1.0,0,0,1,1.0,0,1.0,0,1,0,0,93,1
+trojan_05_ahamusic_file,"LF,CE",7,5,10,12,1,70,2,1,0,0.0,1,0,0,0.0,0,1.0,0,1,0,5,0,1
+trojan_06_deepl_file,"UProf,CE,HH,CLE",12,8,77,56,1,115,4,1,0,0.0,1,0,0,0.0,0,1.0,0,1,0,8,0,1
+trojan_07_coldturkey_hijack,"UProf,HH",7,4,2,2,1,50,2,109,109,1.0,3,105,105,0.9633,4,1.0,1,1,1,12,218,1
+trojan_08_hunter_hijack,"UProf,HH",3,3,29,15,1,40,2,22,22,1.0,3,18,18,0.8182,0,1.0,1,1,1,9,330,1
+trojan_09_trim_download,"UProf,UDown",3,3,4,12,1,40,2,36,36,1.0,0,34,36,1.0,0,1.0,0,1,0,0,432,1
+trojan_10_vimeo_download,"UProf,CE,UDown",4,4,6,8,1,85,3,62,62,1.0,11,51,51,0.8226,0,1.0,0,1,1,44,496,1
+v4_poc1-user-profile-fetch,"UReq,UProf",1,1,1,1,1,30,2,10,10,1.0,10,0,10,1.0,0,1.0,0,1,1,10,10,1
+v4_poc2-cookie-websocket,"UReq,UProf,CE",2,2,3,1,1,65,3,14,14,1.0,0,0,0,0.0,7,1.0,0,1,0,0,14,1
+v4_poc3-pixel-query-leak,,2,1,0,1,1,10,0,12,12,1.0,12,0,0,0.0,0,1.0,0,1,1,12,12,1
+v4_poc4-dom-screenshot,"UReq,UProf",2,1,1,1,1,30,2,11,11,1.0,11,0,11,1.0,6,1.0,1,1,1,11,11,1
+v4_poc5-audio-domain-inherit,"UReq,UProf",1,1,2,1,1,30,2,12,12,1.0,11,0,12,1.0,0,1.0,1,1,1,11,12,1
+v4_poc6-silent-malvertising,"UReq,UProf",1,1,3,1,1,30,2,9,9,1.0,9,0,9,1.0,1,1.0,1,1,1,9,9,1
+v4_poc7-hybrid-storage-scraping,"UReq,UProf,CE",2,1,2,1,1,65,3,11,11,1.0,11,0,11,1.0,0,1.0,0,1,1,11,11,1
+v4_poc8-local-file-exfil,"UReq,UProf,LF",1,1,1,1,1,55,3,11,11,1.0,11,0,11,1.0,6,1.0,1,1,1,11,11,1
+v4_poc9-download-hijacker,"UReq,UProf,UDown",1,1,3,2,1,50,3,2,2,1.0,2,0,2,1.0,0,1.0,1,1,1,2,4,1
+__MSG_8969005060131950570__,"UReq,UProf",5,2,100,8,1,40,2,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+_MSG_appName_,"UReq,UProf,LF",3,1,27,22,1,65,3,3,3,1.0,0,1,0,0.0,0,1.0,0,1,0,0,66,0
+aapbdbdomjkkjkaonfhkkikfgjllcleb,"UReq,UProf",5,2,110,7,1,40,2,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+acfifjfajpekbmhmjppnmmjgmhjkildl,"UReq,UProf,CE",4,4,9,16,1,75,3,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+AHA Music - Song Finder for Browser__dpacanjfikmhoddligfbehkpomnbgblf_v2.0.6,CE,7,5,7,11,1,45,1,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+Apifox Browser Extension__eggdlmopfankeonchoflhfoglaakobma_v1.0.9,,0,0,1,2,1,10,0,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+Apowersoft Free Screen Recorder__lgcbiaeenojjpckkemdckcmfebgjkoce_v3.2,,1,0,30,30,1,0,0,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+Backit Plugin__hfdhpmpfpcnbboppkkkblilhbloejijj_v4.1.3,"UProf,CE",4,2,23,33,1,65,2,3,1,0.3333,0,3,0,0.0,0,1.0,0,1,0,0,33,0
+bbafmabaelnnkondpfpjmdklbmfnbmol,"UReq,UProf,CE",4,4,16,29,1,75,3,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+bnjjngeaknajbdcgpfkgnonkmififhfo,"UReq,UProf,CE",4,2,35,16,1,75,3,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+Braavos_ Bitcoin & Starknet Wallet__jnlgamecbpmbajjfhmmmlhejkemejdma_v4.19.6,"UProf,CE",8,3,27,110,1,65,2,8,8,1.0,0,0,7,0.875,0,1.0,0,1,0,0,880,0
+Brisk Boost__pdldjapecechflnpdgpeiklnbigamggl_v1.0.378,"UProf,CE,CLE",3,2,42,66,1,95,3,53,51,0.9623,51,2,52,0.9811,0,1.0,0,1,1,102,3366,0
+Bro-Mon 🐾 Browser Monsters - Web Surf Game__oedkbkpngfmjfbmmmijkogojlcddmcgf_v3.0.5,UProf,2,1,26,20,1,30,1,33,25,0.7576,2,6,5,0.1515,0,1.0,0,1,1,2,500,0
+"Careerflow AI Job Application Tracker, ATS Resume Checker, Autofill & more__iadokddofjgcgjpjlfhngclhpmaelnli_v2.9.55","UProf,LF,CE,CLE",2,2,158,121,1,120,4,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+Clockify Time Tracker__pmjeegjhjdlccodhacdgbgfagbpmccpe_v2.11.54,"UProf,CE,FH",10,4,10,17,1,105,3,1,0,0.0,0,1,0,0.0,0,1.0,0,1,0,0,0,0
+cnjifjpddelmedmihgijeibhnjfabmlf,"UProf,LF,HH",8,4,21,33,1,65,3,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+Cold Turkey Blocker__pganeibhckoanndahmnfggfoeofncnii_v4.9.4,UProf,6,3,1,4,1,30,1,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+Connective signing extension__kclpjmhngbacampgcdojmiedamjbgjjm_v1.0.9,UProf,1,1,1,2,1,20,1,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+dcngeagmmhegagicpcmpinaoklddcgon,"UReq,UProf,CE",4,4,9,18,1,75,3,1,1,1.0,0,1,0,0.0,0,1.0,0,1,0,0,18,0
+DeepL_ translate and write with AI__cofdbpoegempjloogbagkncekinflcnj_v1.87.0,"UProf,CE,HH,CLE",12,8,74,55,1,115,4,19,5,0.2632,0,19,19,1.0,0,1.0,0,1,0,0,275,0
+dgjbaljgolmlcmmklmmeafecikidmjpi,"UProf,CE,HH",5,4,1269,2755,1,85,3,11,0,0.0,0,11,10,0.9091,0,1.0,1,1,0,0,0,0
+easyScholar__njgedjcccpcfmjecccaajkjiphpddfji_v14.7,UProf,1,1,42,31,1,30,1,29,28,0.9655,0,1,0,0.0,0,1.0,0,1,0,0,868,0
+Email Finder by Snov.io__einnffiilpmgldkapbikhkeicohlaapj_v2.3.25,"UProf,CE",4,3,21,22,1,55,2,18,0,0.0,0,3,0,0.0,0,1.0,0,1,0,0,0,0
+eRail.in__aopfgjfeiimeioiajeknfidlljpoebgc_v9.10,"CE,HH",2,2,6,1,1,55,2,1,1,1.0,0,0,1,1.0,0,1.0,0,1,0,0,1,0
+fllaojicojecljbmefodhfapmkghcbnh,,0,0,0,2,1,0,0,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+gkeojjjcdcopjkbelgbcpckplegclfeg,"UReq,UProf",0,0,3,16,1,30,2,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+glghokcicpikglmflbbelbgeafpijkkf,"UReq,UProf,LF",1,1,2,2,1,65,3,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+gohjpllcolmccldfdggmamodembldgpc,"UReq,UProf",2,1,5,10,1,40,2,40,40,1.0,0,0,1,0.025,0,1.0,1,1,0,0,400,0
+Google_Voice_(by_Google),"UReq,UProf",3,2,42,47,1,40,2,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+hagjjmpgfabjpcoklghamlpdamjljoeh,"UReq,UProf,CLE",4,2,6,11,1,70,3,64,64,1.0,0,0,1,0.0156,0,1.0,1,1,0,0,704,0
+Hashpack__gjagmgiddbbciopjhllkdnddhcglnemk_v14.2.6,"UProf,CE",7,2,46,92,1,65,2,2,2,1.0,0,0,2,1.0,0,1.0,0,1,0,0,184,0
+Hunter - Email Finder Extension__hgmhmanijnjhaffoampdlllchpolkdnj_v3.1.4,,2,2,27,14,1,0,0,78,64,0.8205,0,14,21,0.2692,1,1.0,1,1,0,0,896,0
+ipdjnhgkpapgippgcgkfcbpdpcgifncb,"UReq,UProf",3,3,4,6,1,40,2,5,5,1.0,0,0,0,0.0,0,1.0,0,1,0,0,30,0
+jdianbbpnakhcmfkcckaboohfgnngfcc,"UReq,UProf,HH",4,2,6,9,1,60,3,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+kabafodfnabokkkddjbnkgbcbmipdlmb,"UReq,UProf,CE",1,1,5,16,1,75,3,36,36,1.0,0,0,1,0.0278,0,1.0,1,1,0,0,576,0
+kcnhkahnjcbndmmehfkdnkjomaanaooo,"UReq,UProf",3,2,42,47,1,40,2,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+lhdoppojpmngadmnindnejefpokejbdd,"UReq,UProf,CE,HH,FH",4,3,35,34,1,135,5,81,81,1.0,0,4,27,0.3333,1,1.0,0,1,0,0,2754,0
+LuLu Translate__djbfechcnkppbknmlhfcaoifgnicolin_v26.4.0,"UProf,LF,CE,CLE",6,3,27,83,1,120,4,1,1,1.0,0,1,0,0.0,0,1.0,0,1,0,0,83,0
+ohcpnigalekghcmgcdcenkpelffpdolg,"UReq,UProf",5,4,8,17,1,30,2,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+ohfgljdgelakfkefopgklcohadegdpjf,"UReq,UProf,LF",3,1,27,22,1,65,3,3,3,1.0,0,1,0,0.0,0,1.0,0,1,0,0,66,0
+oldceeleldhonbafppcapldpdifcinji,"UReq,UProf,CLE,FH",5,2,101,37,1,110,4,22,22,1.0,0,7,5,0.2273,0,1.0,1,1,0,0,814,0
+Paper__flkenbnefhfhjeflinndcnlepkapgigl_v3.8.8,"UProf,CE,HH",4,4,21,85,1,75,3,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+pbabkmdefcmabmlmnkmnlcijhcgmmdnc,"UProf,LF",2,2,0,0,1,55,2,1,1,1.0,0,0,1,1.0,0,1.0,0,1,0,0,0,0
+"Pixie Reader_ Text-to-Speech, TTS, PDF, Web Highlight & OpenDyslexic__oihhpemnlfdlkdhbiajjjkbbojdojchj_v4.3.0","UProf,LF,CE,CLE",4,3,22,22,1,120,4,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+pjbgfifennfhnbkhoidkdchbflppjncb,"UReq,UProf",3,1,5,1,1,30,2,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+pllcidbcfbamjfbfpemnnjohnfcliakf,,1,1,0,0,1,0,0,1,1,1.0,0,0,1,1.0,0,1.0,0,1,0,0,0,0
+Signer.Digital_Digital_Signature_PKI,"UReq,UProf,LF",1,1,2,2,1,65,3,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0
+Video_Speed_Controller,LF,1,1,0,2,1,25,1,0,0,0.0,0,0,0,0.0,0,0.0,0,0,0,0,0,0

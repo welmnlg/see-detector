@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "SEE Protector",
+  "name": "SEE Detector",
   "version": "1.0.0",
   "description": "Ekstensi pendeteksi keamanan (Real-Time Protection) terhadap serangan Stealth Extension Exfiltration.",
   "permissions": [
@@ -15,7 +15,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Buka Dashboard SEE Protector",
+    "default_title": "Buka Dashboard SEE Detector",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png",

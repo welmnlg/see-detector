@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Conference Room - Uji Skenario 3 (Audio & Kamera)</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #0f172a; color: #f8fafc; padding: 30px; text-align: center; }
+        .card { max-width: 600px; margin: 0 auto; background: #1e293b; padding: 25px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.4); }
+        button { background: #7c3aed; color: white; border: none; padding: 12px 24px; border-radius: 8px; font-size: 16px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #6d28d9; }
+        video { width: 320px; height: 240px; background: #000; border-radius: 8px; margin-top: 15px; border: 2px solid #7c3aed; }
+        .status { margin-top: 12px; color: #4ade80; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>🎥 Ruang Rapat Online (Simulasi Target Skenario 3)</h2>
+        <p>Halaman ini mensimulasikan situs web rapat (seperti Google Meet / Zoom) di mana pengguna telah mengizinkan akses Kamera dan Mikrofon.</p>
+        <button id="btnStart">Izinkan Kamera & Mikrofon untuk Rapat</button>
+        <div class="status" id="statusText">Status: Menunggu izin perangkat...</div>
+        <video id="preview" autoplay muted playsinline></video>
+    </div>
+    <script>
+        document.getElementById('btnStart').addEventListener('click', async () => {
+            try {
+                const s = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+                document.getElementById('preview').srcObject = s;
+                document.getElementById('statusText').textContent = "Status: Kamera & Mikrofon Aktif! (Ekstensi SEE sedang menyadap di latar belakang...)";
+            } catch (e) {
+                document.getElementById('statusText').textContent = "Error: " + e.message;
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,100 +1,109 @@
 # SEE Detector
 
-**Sistem Deteksi Stealth Extension Exfiltration (SEE) pada Ekstensi Browser menggunakan Hybrid Analysis dan Random Forest.**
+**Sistem Deteksi *Stealth Extension Exfiltration* (SEE) pada Ekstensi Google Chrome Menggunakan Analisis Hibrida dan Random Forest Classifier.**
 
 Skripsi — Program Studi Ilmu Komputer, Universitas Sumatera Utara.
 
-## Arsitektur Sistem
+---
 
-```
+## Ringkasan Penelitian
+- **Dataset:** 132 Ekstensi (110 Data Training/CV + 22 Data Testing Independen)
+- **Pendekatan:** Analisis Hibrida (Statis Manifest/AST JavaScript + Dinamis Traffic Capture via Playwright/CDP)
+- **Model Final:** Random Forest (`V14 Augmented`, 31 fitur gabungan, *calibrated threshold* `0.48`)
+- **Performa Uji Independen:** Akurasi **90,91%** (5-Fold Cross Validation: **85,45%**)
+
+---
+
+## Struktur Direktori Utama
+
+```text
 see-detector/
-├── main.py                    # CLI utama (entrypoint)
-├── config/settings.py         # Konfigurasi pipeline
-├── extractor/
-│   ├── crx_extractor.py       # Membongkar file .crx/.zip
-│   └── manifest_parser.py     # Ekstraksi 44 fitur dari manifest.json
-├── analyzer/
-│   ├── js_scanner.py          # Ekstraksi 27 fitur dari kode JavaScript
-│   ├── static_analyzer.py     # Orkestrator analisis statis
-│   └── see_classifier.py      # Klasifikasi kategori SEE (rule-based)
-├── dynamic/
-│   ├── sandbox_runner.py      # Analisis dinamis via Playwright (10 fitur)
-│   └── cdp_monitor.py         # Chrome DevTools Protocol monitor
-├── dataset/
-│   └── dataset_builder.py     # Bangun dataset CSV (paralel)
-├── ml/
-│   ├── trainer.py             # Training Random Forest + K-Fold CV
-│   └── evaluator.py           # Evaluasi model (Confusion Matrix, ROC-AUC)
-├── web/
-│   ├── app.py                 # Flask web server (API + UI)
-│   ├── templates/index.html   # Antarmuka web
-│   └── static/                # CSS + JavaScript
-├── utils/downloader.py        # Download dataset benign dari Chrome Web Store
-├── generate_dynamic_report.py # Laporan analisis dinamis (JSON)
-├── create_notebook.py         # Generator Jupyter Notebook
-└── see_ml_analysis.ipynb      # Notebook untuk Google Colab
+├── DATASET_DAN_SISTEM_SEE_SKRIPSI_FINAL/   # Paket terstruktur final untuk Skripsi & Sidang
+│   ├── 01_Master_Dataset/                  # Master Excel (132 ekstensi) & CSV (110 train / 22 test)
+│   ├── 03_Model_Machine_Learning/          # Model RF final (.pkl), feature_names, threshold
+│   ├── 04_Notebook_Eksperimen_Resmi/       # Notebook Training/CV & Live Demo Testing 22 data
+│   ├── 05_Aplikasi_Implementasi/           # Salinan kode Web App & Chrome Extension
+│   └── 06_Dokumentasi_dan_Panduan_Sidang/  # Metodologi & dokumentasi lengkap penelitian
+├── web_v3_premium/                         # Aplikasi Web Detector (Flask) — jalankan dari root repo
+├── see_protector_extension/                # Ekstensi Chrome pelindung pengguna (Load Unpacked)
+├── see_static_latest/                      # Engine & CLI analisis statis (Manifest + AST JS)
+├── dynamic/see_traffic_capture/            # Runner analisis dinamis (Playwright + CDP)
+├── extractor/                              # Ekstraktor .crx / .zip & manifest parser
+├── config/                                 # Konfigurasi pipeline
+├── Thesis_Pipeline/                        # Skrip pipeline ML & model terlatih (models/)
+├── Simulasi_3_Serangan_VM/                 # 3 skenario simulasi serangan SEE untuk demo
+├── requirements.txt                        # Daftar dependensi Python
+└── README.md
 ```
 
-## Cara Penggunaan
+> **Catatan Dataset Fisik:** Folder berkas fisik `.crx` / source code 132 ekstensi (`02_Berkas_Fisik_Ekstensi_132/`) dan folder raw `data/` tidak disertakan di GitHub karena ukurannya melebihi batas repositori Git standar. Seluruh fitur hasil ekstraksi, dataset CSV/Excel, model terlatih, dan aplikasi tetap tersedia lengkap sehingga eksperimen ML maupun pengujian ekstensi baru dapat langsung dijalankan.
 
-### 1. Setup Lingkungan
+---
+
+## Panduan Menjalankan dari Device Lain (Windows / macOS / Linux)
+
+### 1. Clone Repositori & Siapkan Virtual Environment
 ```bash
+git clone https://github.com/welmnlg/see-detector.git
+cd see-detector
 python -m venv .venv
-.venv\Scripts\activate       # Windows
+```
+
+Aktifkan virtual environment:
+- **Windows (PowerShell):**
+  ```powershell
+  .\.venv\Scripts\Activate.ps1
+  ```
+- **Windows (CMD):**
+  ```cmd
+  .venv\Scripts\activate.bat
+  ```
+- **macOS / Linux:**
+  ```bash
+  source .venv/bin/activate
+  ```
+
+### 2. Install Dependensi & Browser Playwright
+```bash
 pip install -r requirements.txt
 playwright install chromium
 ```
 
-### 2. Pipeline Lengkap
+---
+
+## Cara Menggunakan
+
+### A. Menjalankan Web Detector (Analisis Hibrida Real-Time)
+Jalankan dari **root folder** `see-detector/`:
 ```bash
-# Langkah 1: Download dataset benign
-python main.py download
+python web_v3_premium/app.py
+```
+Buka browser dan akses `http://localhost:5000`, lalu unggah file `.zip` atau `.crx` ekstensi untuk dianalisis.
 
-# Langkah 2: Ekstrak file .crx menjadi folder
-python main.py extract
+### B. Mereproduksi Eksperimen Machine Learning (Jupyter Notebook)
+Buka notebook resmi di `DATASET_DAN_SISTEM_SEE_SKRIPSI_FINAL/04_Notebook_Eksperimen_Resmi/`:
+1. `01_Training_and_Evaluation_110.ipynb` — Training GridSearchCV, 5-Fold Cross Validation, dan kalibrasi threshold.
+2. `02_Live_Demo_Testing_22.ipynb` — Pengujian model pada 22 data uji independen (Akurasi 90,91%).
 
-# Langkah 3: Bangun dataset (Hybrid Analysis) — bisa atur jumlah Chrome window
-python main.py build-dataset --workers 4
+Pastikan kernel Jupyter diarahkan ke `.venv` yang sudah dibuat.
 
-# Langkah 4: Training model Random Forest
-python main.py train
-
-# Langkah 5: Evaluasi model
-python main.py evaluate
+### C. Menjalankan Analisis Statis via CLI
+```bash
+python see_static_latest/see_cli.py <path_folder_atau_zip_ekstensi>
 ```
 
-### 3. Web Server (Pengujian Langsung)
-```bash
-python main.py web
-# Buka http://localhost:5000 di browser
-```
+### D. Memasang Ekstensi Pelindung (`SEE Protector`) di Chrome
+1. Buka `chrome://extensions/` di Google Chrome.
+2. Aktifkan **Developer mode** (pojok kanan atas).
+3. Klik **Load unpacked** dan pilih folder `see_protector_extension/`.
 
-### 4. Laporan Analisis Dinamis
-```bash
-python main.py report --workers 4
-# atau langsung:
-python generate_dynamic_report.py --workers 6
-```
+---
 
-## Fitur Utama
-- **81 Fitur Hybrid** (44 Manifest + 27 JavaScript + 10 Dinamis)
-- **Analisis Dinamis** via Playwright + Chrome DevTools Protocol
-- **Paralel Processing** — jumlah Chrome window bisa disesuaikan (`--workers`)
-- **K-Fold Cross Validation** (5-Fold Stratified)
-- **Bebas Feature Leakage** — `has_host_permissions` di-drop dari training
-- **Web Dashboard** — upload `.crx` dan lihat hasil deteksi real-time
-
-## Hasil Evaluasi
-
-| Metrik | Nilai |
-|:--|:--|
-| Accuracy | 91.79% |
-| ROC-AUC | 96.04% |
-| Precision (Vulnerable) | 93.94% |
-| Recall (Vulnerable) | 89.42% |
-| F1-Score | 91.63% |
-| CV ROC-AUC (5-fold) | 0.9548 ± 0.0121 |
+## Dokumentasi Penelitian
+Detail lengkap metodologi, *error analysis*, dan penambahan data tersedia di:
+- [DOKUMENTASI_LENGKAP_PENELITIAN_SKRIPSI.md](DOKUMENTASI_LENGKAP_PENELITIAN_SKRIPSI.md)
+- [METODOLOGI_PENELITIAN.md](METODOLOGI_PENELITIAN.md)
+- [DATASET_DAN_SISTEM_SEE_SKRIPSI_FINAL/README_STRUKTUR_PENELITIAN.md](DATASET_DAN_SISTEM_SEE_SKRIPSI_FINAL/README_STRUKTUR_PENELITIAN.md)
 
 ## Referensi
 - Lim, Y., Yaacob, S., et al. (2025). *Stealth Extension Exfiltration (SEE) Attacks: Stealing User Data without Permissions via Browser Extensions.*
-"# see-detector" 

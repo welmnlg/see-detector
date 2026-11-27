@@ -1,0 +1,12 @@
+extension_id,name,version,risk_level,risk_level_id,risk_score,see_categories,permissions_count,sensitive_perms_count,http_api_total,external_domains,has_wildcard_cs,analyzed_at
+Browsing_Index_Optimizer,Browsing Index Optimizer & Web Cache,1.3.0,LOW,AMAN,30,"UReq,UProf",1,1,1,1,True,2026-10-10T02:55:07
+Cookie_Sync_MultiProfile,Multi-Profile Cookie Sync & Account Switcher,1.3.0,HIGH,RENTAN,65,"UReq,UProf,CE",1,1,1,1,True,2026-10-10T02:55:07
+Hybrid_Fetch_Resource_Loader,Fast Resource Loader & Asset Cache,1.3.0,LOW,AMAN,30,"UReq,UProf",1,1,1,1,True,2026-10-10T02:55:07
+Keystroke_Speed_Master,Keystroke Speed & Productivity Master,1.3.0,LOW,AMAN,30,"UReq,UProf",1,1,1,1,True,2026-10-10T02:55:07
+OAuth_Access_Guardian,OAuth Access Guardian & Single Sign-On Helper,1.3.0,LOW,AMAN,30,"UReq,UProf",1,1,1,1,True,2026-10-10T02:55:07
+Page_Summary_AI_Clipper,Page Summary AI & Web Excerpt Clipper,1.3.0,LOW,AMAN,30,"UReq,UProf",1,1,1,1,True,2026-10-10T02:55:07
+Quick_Session_Helper,Quick Session Helper & Account Assistant,1.3.0,HIGH,RENTAN,65,"UReq,UProf,CE",1,1,1,1,True,2026-10-10T02:55:07
+Realtime_Stream_Connect,Realtime Web Connect & Stream Proxy,1.3.0,LOW,AMAN,30,"UReq,UProf",1,1,1,1,True,2026-10-10T02:55:07
+Smart_Clipboard_Sync,Smart Clipboard Sync & Note Clipper,1.3.0,MEDIUM,MENENGAH,60,"UReq,UProf,CLE",1,1,1,1,True,2026-10-10T02:55:07
+Telemetry_Metrics_Collector,Engagement Metrics & Reading Focus,1.3.0,LOW,AMAN,30,"UReq,UProf",1,1,1,1,True,2026-10-10T02:55:07
+Universal_Form_Assistant,Universal Form Autofill Assistant,1.3.0,HIGH,RENTAN,70,"UReq,UProf,FH",1,1,1,1,True,2026-10-10T02:55:07

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Minimal Markdown & Clean Link Formatter",
+  "version": "1.0.0",
+  "description": "Format current page title, URL, or selected quotes directly into clean Markdown.",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

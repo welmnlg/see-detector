@@ -1,0 +1,23 @@
+No,extension_id,actual_label,predicted_label,prob_aman,prob_rentan,evaluasi,permissions_count,sensitive_perms_count,has_wildcard_cs,cat_UProf,cat_FH,dyn_total_reqs,dyn_cs_reqs,dyn_sw_reqs,dyn_post_reqs,dyn_unauth_reqs,dyn_unique_domains,dyn_payload_has_url,dyn_payload_has_html,dyn_payload_has_sensitive,dyn_telemetry_leak,dyn_obfs_b64,dyn_dom_scraping_flag,dyn_ratio_unauth,dyn_ratio_post,has_any_traffic,cs_x_unauth_reqs,sens_perms_x_leakage,is_high_risk_dynamic,cat_LF,cat_UReq,cat_HH,cat_CLE,cat_CE,cat_UDown
+1,aoipkhoiccpbmbgbinbplkgdhgmjeiek,AMAN,AMAN,0.9115,0.0885,BENAR,9,4,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0
+2,dbfoemgnkgieejfkaddieamagdfepnff,AMAN,AMAN,0.6759,0.3241,BENAR,7,3,0,1,1,2,0,1,2,1,2,1,0,0,0,0,0,0.5,1.0,1,0,0,0,0,0,0,0,0,0
+3,dogkpdfcklifaemcdfbildhcofnopogp,AMAN,AMAN,0.9194,0.0806,BENAR,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,1,0,0,0,0,0
+4,egmgebeelgaakhaoodlmnimbfemfgdah,AMAN,AMAN,0.7008,0.2992,BENAR,2,2,0,1,0,3,0,0,1,3,2,1,0,0,0,0,0,1.0,0.3333,1,0,0,0,0,0,0,0,0,0
+5,fgmbnmjmbjenlhbefngfibmjkpbcljaj,AMAN,AMAN,0.6487,0.3513,BENAR,6,2,0,1,1,12,0,1,2,12,6,0,0,0,0,0,0,1.0,0.1667,1,0,0,0,0,1,1,1,0,0
+6,idlepjdnhiagmieafhenbeaacbgiolde,AMAN,AMAN,0.6317,0.3683,BENAR,1,1,0,0,0,12,0,0,0,12,3,0,0,0,0,0,0,1.0,0.0,1,0,0,0,0,0,0,0,0,0
+7,ijpcmpbcokpgmecfkmehleemljfkeimo,AMAN,AMAN,0.6673,0.3327,BENAR,4,2,0,1,0,31,0,0,5,31,10,1,0,0,0,0,0,1.0,0.1613,1,0,0,0,0,0,0,0,0,0
+8,iledlaeogohbilgbfhmbgkgmpplbfboh,AMAN,AMAN,0.5654,0.4346,BENAR,8,3,0,1,1,2,0,0,2,2,2,1,0,1,1,0,0,1.0,1.0,1,0,6,1,0,0,0,0,1,0
+9,kbfnbcaeplbcioakkpcpgfkobkghlhen,AMAN,AMAN,0.8873,0.1127,BENAR,7,6,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,1,1,0
+10,nljcdkjpjnhlilgepggmmagnmebhadnk,AMAN,AMAN,0.9353,0.0647,BENAR,3,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0,1,0,0,1,0
+11,ppnbnpeolgkicgegkbkbjmhlideopiji,AMAN,AMAN,0.9142,0.0858,BENAR,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0
+12,aefnhblheiipdmabgpokemoockkkmall,RENTAN,RENTAN,0.4691,0.5309,BENAR,2,2,0,1,0,2,0,2,2,2,1,1,0,2,0,0,0,1.0,1.0,1,0,4,1,0,1,0,0,0,1
+13,bahjnakiionbepnlbogdkojcehaeefnp,RENTAN,RENTAN,0.4202,0.5798,BENAR,6,2,0,1,1,7,0,7,7,7,1,7,0,7,0,0,1,1.0,1.0,1,0,14,1,0,1,0,0,1,0
+14,bnncgecfpjfboeafmngppdckgojkfilj,RENTAN,AMAN,0.5289,0.4711,SALAH (False Negative),2,2,0,1,0,1,0,1,1,1,1,1,0,1,0,0,0,1.0,1.0,1,0,2,1,0,1,0,0,0,0
+15,djlkndgbafhibbllpfcmaokmmgmjlfdl,RENTAN,RENTAN,0.4596,0.5404,BENAR,1,1,0,1,1,2,0,2,2,2,1,0,0,2,0,0,0,1.0,1.0,1,0,2,1,0,0,0,0,0,0
+16,ekhceieakefcgimbkofponkedbmglmhp,RENTAN,RENTAN,0.4589,0.5411,BENAR,1,1,0,1,0,2,0,1,2,2,2,1,0,1,0,0,0,1.0,1.0,1,0,1,1,0,0,0,0,0,0
+17,eoolfmmapnkhandljfaaofncecfakljd,RENTAN,AMAN,0.5593,0.4407,SALAH (False Negative),4,2,0,1,0,17,0,14,4,17,4,1,0,1,1,0,1,1.0,0.2353,1,0,4,1,0,1,1,0,0,0
+18,kkjfchcdpkmepfeoifeabpaimmejhokd,RENTAN,RENTAN,0.2857,0.7143,BENAR,1,1,0,1,0,11,0,11,11,11,1,11,0,11,0,0,1,1.0,1.0,1,0,11,1,0,0,0,0,0,0
+19,laankejkbhbdhmipfmgcngdelahlfoji,RENTAN,RENTAN,0.2084,0.7916,BENAR,6,3,0,1,1,36,27,4,28,36,5,28,0,28,0,0,0,1.0,0.7778,1,972,84,1,0,1,0,0,0,0
+20,odepgchmjhknppjoihgmfdmlgkihmghp,RENTAN,AMAN,0.5228,0.4772,SALAH (False Negative),5,3,0,1,0,43,0,31,29,38,10,26,0,27,0,0,1,0.8837,0.6744,1,0,81,1,0,0,0,0,1,0
+21,okkghdiiidhbacedocakniiainbpakoe,RENTAN,RENTAN,0.2196,0.7804,BENAR,1,1,0,1,0,3,2,1,1,3,2,1,0,1,0,0,1,1.0,0.3333,1,6,1,1,0,1,0,0,0,0
+22,phkbamefinggmakgklpkljjmgibohnba,RENTAN,RENTAN,0.4092,0.5908,BENAR,4,2,0,1,1,58,0,57,53,58,4,50,0,53,1,0,1,1.0,0.9138,1,0,108,1,0,1,0,1,1,0

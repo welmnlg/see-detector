@@ -1,0 +1,16 @@
+extension_id,name,version,risk_level,risk_level_id,risk_score,see_categories,permissions_count,sensitive_perms_count,http_api_total,external_domains,has_wildcard_cs,analyzed_at
+boapjdphamdkfjfdibbdpcemcdncfhjf,"GradeTransferer - Transfer, Scale & Sort Grades | Save Time, Reduce Errors",3.2.0,HIGH,RENTAN,95,"UReq,UProf,CE,HH",5,4,43,17,True,2026-10-10T01:51:29
+cdnapgfjopgaggbmfgbiinmmbdcglnam,OpenDyslexic for Chrome,2026.7.29,MEDIUM,MENENGAH,35,LF,2,2,0,11,True,2026-10-10T01:51:29
+ekjhggmngmlemlalphejlafdmldloanb,TrustBuilder Backup,3.2.0,LOW,AMAN,10,UReq,4,3,2,0,True,2026-10-10T01:51:29
+gbbnddjfcllebfcnihfgmdplgaiejepc,Subscribe RSS Feeds in Feedly,1.6.0,LOW,AMAN,0,,2,1,0,3,True,2026-10-10T01:51:30
+gcplhmogdjioeaenmehmapbdonklmdnc,Fleeting Notes,0.11.2,HIGH,RENTAN,85,"UReq,UProf,LF,CLE",4,2,15,14,True,2026-10-10T01:51:32
+hmdmhilocobgohohpdpolmibjklfgkbi,Odoo Debug,5.1,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T01:51:32
+ibkclpciafdglkjkcibmohobjkcfkaef,META SEO inspector,3.11.2,MEDIUM,MENENGAH,40,"UReq,UProf",3,2,7,22,True,2026-10-10T01:51:32
+kabafodfnabokkkddjbnkgbcbmipdlmb,"Tasks for Canvas – now supporting Blackboard, D2L Brightspace",1.6.4,HIGH,RENTAN,75,"UReq,UProf,CE",1,1,5,15,True,2026-10-10T01:51:33
+kicmpbbbloliabpbfkfcmflbmlcakeck,ClickFix Block,0.0.9.43,MEDIUM,MENENGAH,60,"UReq,UProf,CLE",2,2,2,3,True,2026-10-10T01:51:33
+kinfihfgknmecicjmadebldjeknakbpj,Mouse Cursor - Custom Cursor,4.2.4,LOW,AMAN,10,,3,1,0,7,True,2026-10-10T01:51:35
+lpfemeioodjbpieminkklglpmhlngfcn,WebChatGPT: Prompt library with web access,4.1.77,HIGH,RENTAN,95,"UReq,UProf,CE,HH",2,2,42,56,True,2026-10-10T01:51:38
+mfcbionkkeneafiinickfojmcalhflgf,HTML Snipper,0.0.2,LOW,AMAN,0,,0,0,0,1,True,2026-10-10T01:51:38
+odfaaonbinobeomfaaepmjjhodelkkke,Porn Blocker,2.0.23,MEDIUM,MENENGAH,60,"UReq,UProf,HH",1,1,5,17,True,2026-10-10T01:51:38
+Vercel__lahhiofdgnbcgmemekkmjnpifojdaelb_v1.4.1,Vercel,1.4.1,MEDIUM,MENENGAH,35,CE,3,2,2,6,True,2026-10-10T01:51:38
+WebChatGPT_ Prompt library with web access__lpfemeioodjbpieminkklglpmhlngfcn_v4.1.75,WebChatGPT: Prompt library with web access,4.1.75,HIGH,RENTAN,95,"UReq,UProf,CE,HH",2,2,42,56,True,2026-10-10T01:51:47

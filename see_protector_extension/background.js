@@ -8,11 +8,11 @@ chrome.management.onInstalled.addListener((info) => {
         return;
     }
 
-    console.log(`[SEE Protector] Ekstensi baru terdeteksi: ${info.name} (${info.id})`);
+    console.log(`[SEE Detector] Ekstensi baru terdeteksi: ${info.name} (${info.id})`);
 
     // 1. Segera nonaktifkan ekstensi
     chrome.management.setEnabled(info.id, false, () => {
-        console.log(`[SEE Protector] Ekstensi ${info.name} berhasil ditahan.`);
+        console.log(`[SEE Detector] Ekstensi ${info.name} berhasil ditahan.`);
 
         // 2. Simpan info untuk dibaca oleh report.js
         chrome.storage.local.set({
@@ -25,7 +25,7 @@ chrome.management.onInstalled.addListener((info) => {
             chrome.notifications.create({
                 type: "basic",
                 iconUrl: "icons/icon128.png",
-                title: "SEE Protector",
+                title: "SEE Detector",
                 message: `Menahan ekstensi ${info.name} untuk analisis ML...`
             });
             chrome.windows.create({

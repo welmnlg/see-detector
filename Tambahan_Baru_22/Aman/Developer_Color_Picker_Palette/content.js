@@ -1,0 +1,1 @@
+console.log('[Color Palette] Ready to inspect.');

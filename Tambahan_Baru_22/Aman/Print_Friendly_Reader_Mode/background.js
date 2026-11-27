@@ -1,0 +1,1 @@
+console.log('[Print Friendly] Service worker active.');

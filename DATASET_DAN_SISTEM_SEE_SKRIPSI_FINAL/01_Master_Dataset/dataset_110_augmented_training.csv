@@ -1,0 +1,111 @@
+No,extension_id,label_text,permissions_count,sensitive_perms_count,has_wildcard_cs,cat_CE,cat_CLE,cat_FH,cat_HE,cat_HH,cat_LF,cat_UDown,cat_UProf,cat_UReq,dyn_total_reqs,dyn_cs_reqs,dyn_sw_reqs,dyn_post_reqs,dyn_unauth_reqs,dyn_unique_domains,dyn_payload_has_url,dyn_payload_has_html,dyn_payload_has_sensitive,dyn_telemetry_leak,dyn_obfs_b64,dyn_dom_scraping_flag,dyn_ratio_unauth,dyn_ratio_post,has_any_traffic,cs_x_unauth_reqs,sens_perms_x_leakage,is_high_risk_dynamic,label
+1,abpppenajdmdganodlmoeocldojbbjgp,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,16,10,0,1,16,4,1,0,0,0,0,0,1.0,0.0625,1,160,0,0,1
+2,bbdpihagclfjiodkbebbheamdhifhcgl,RENTAN,4,4,1,1,1,0,0,0,0,0,1,0,18,0,18,0,18,1,0,0,0,0,0,1,1.0,0.0,1,0,0,0,1
+3,clglplmhjdibddcnnhdljjpnoaomjgnc,RENTAN,0,0,1,0,0,0,0,0,0,0,0,0,24,0,0,5,24,10,1,0,1,0,0,1,1.0,0.2083,1,0,0,1,1
+4,cnmbailpgmdagpofalkeoeooefdkjfdl__Wallet_Highlighter_Crypto,RENTAN,3,2,1,1,0,1,0,0,0,0,1,1,82,60,4,53,82,11,1,1,1,0,0,1,1.0,0.6463,1,4920,4,1,1
+5,coegijljhiejhdodjbnlglffjomlbgmi,RENTAN,1,1,1,1,1,0,0,0,0,0,1,1,26,0,26,26,26,1,26,0,4,0,0,1,1.0,1.0,1,0,4,1,1
+6,dnneokphfalflgkbijimhkhnfdnbiknh__Chill,RENTAN,6,3,1,1,0,0,0,0,0,0,1,1,23,10,3,2,23,3,0,0,0,0,0,0,1.0,0.087,1,230,0,0,1
+7,hmccfhejfgfjkmmmmhmlnhkoidinlaab__JustDone_AI_Writing_Assistant,RENTAN,3,2,1,1,0,0,0,0,0,0,1,1,295,115,15,86,295,41,12,0,31,3,0,1,1.0,0.2915,1,33925,68,1,1
+8,okfhhlbflgmnjaenclbikcgbieenpmmb__Ascendion_VisitE,RENTAN,4,3,1,0,0,0,0,0,0,0,1,1,5,5,0,5,5,1,0,0,0,0,0,0,1.0,1.0,1,25,0,0,1
+9,poc21-webrtc-ip-leak,RENTAN,0,0,1,0,0,0,0,0,0,0,1,1,20,20,0,20,20,1,0,0,0,0,0,0,1.0,1.0,1,400,0,0,1
+10,poc22-clipboard-sync,RENTAN,1,1,1,0,1,0,0,0,0,0,1,1,19,19,0,19,19,1,0,0,0,0,0,0,1.0,1.0,1,361,0,0,1
+11,poc23-stealth-keylogger,RENTAN,0,0,1,0,0,0,0,0,0,0,1,1,34,34,0,34,34,1,0,0,0,0,0,0,1.0,1.0,1,1156,0,0,1
+12,poc24-websocket-exfil,RENTAN,0,0,1,1,0,0,0,0,0,0,1,1,18,0,0,0,18,1,0,0,2,0,0,0,1.0,0.0,1,0,0,1,1
+13,poc25-drive-uploader,RENTAN,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,1
+14,poc26-canvas-fingerprint,RENTAN,0,0,1,0,0,0,0,0,0,0,1,1,11,11,0,11,11,1,0,0,0,0,0,0,1.0,1.0,1,121,0,0,1
+15,poc27-local-file-reader,RENTAN,0,0,1,0,0,0,0,0,0,0,1,1,2,1,0,2,2,2,1,0,1,0,0,0,1.0,1.0,1,2,0,1,1
+16,poc28-invisible-autofill,RENTAN,0,0,1,0,0,0,0,0,0,0,1,1,7,7,0,7,7,1,0,2,3,0,0,0,1.0,1.0,1,49,0,1,1
+17,poc29-header-manipulator,RENTAN,1,1,1,0,0,0,0,1,0,0,1,1,11,11,0,11,11,1,0,0,0,0,0,0,1.0,1.0,1,121,0,0,1
+18,poc30-silent-pdf-gen,RENTAN,0,0,1,0,0,0,0,0,0,0,1,1,11,0,11,11,11,1,0,0,1,0,0,1,1.0,1.0,1,0,0,1,1
+19,poc31-history-scraper,RENTAN,1,1,1,0,0,0,1,0,0,0,1,1,1,0,1,1,1,1,1,0,1,0,0,0,1.0,1.0,1,0,1,1,1
+20,poc32-storage-thief,RENTAN,0,0,1,0,0,0,0,0,0,0,1,1,11,11,0,11,11,1,0,0,1,0,0,0,1.0,1.0,1,121,0,1,1
+21,poc33-affiliate-swap,RENTAN,0,0,1,0,0,0,0,0,0,0,1,1,11,11,0,11,11,1,0,0,0,0,0,0,1.0,1.0,1,121,0,0,1
+22,trojan_01_careerflow_profiling,RENTAN,2,2,1,1,1,0,0,0,1,0,1,0,121,13,54,56,121,20,13,0,5,12,0,1,1.0,0.4628,1,1573,34,1,1
+23,trojan_02_clockify_profiling,RENTAN,10,4,1,1,0,1,0,0,0,0,1,0,45,0,45,44,0,2,11,0,2,12,0,1,0.0,0.9778,1,0,56,1,1
+24,trojan_03_yoroi_cookie,RENTAN,4,3,1,1,0,0,0,1,1,0,1,0,1,0,0,1,1,1,1,0,0,0,0,0,1.0,1.0,1,0,0,0,1
+25,trojan_04_hashpack_cookie,RENTAN,8,3,1,1,0,0,0,0,0,0,1,0,1,0,0,1,1,1,1,0,0,0,0,0,1.0,1.0,1,0,0,0,1
+26,trojan_05_ahamusic_file,RENTAN,7,5,1,1,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,1,0,0,0,1
+27,trojan_06_deepl_file,RENTAN,12,8,1,1,1,0,0,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,1,0,0,0,1
+28,trojan_07_coldturkey_hijack,RENTAN,7,4,1,0,0,0,0,1,0,0,1,0,109,3,105,105,109,1,73,0,24,76,0,1,1.0,0.9633,1,327,400,1,1
+29,trojan_08_hunter_hijack,RENTAN,3,3,1,0,0,0,0,1,0,0,1,0,22,3,18,18,22,1,16,0,14,17,0,1,1.0,0.8182,1,66,93,1,1
+30,trojan_09_trim_download,RENTAN,3,3,1,0,0,0,0,0,0,1,1,0,36,0,34,36,36,2,2,0,0,0,0,0,1.0,1.0,1,0,0,0,1
+31,trojan_10_vimeo_download,RENTAN,4,4,1,1,0,0,0,0,0,1,1,0,62,11,51,51,62,2,0,0,0,0,0,0,1.0,0.8226,1,682,0,0,1
+32,v4_poc1-user-profile-fetch,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,10,10,0,10,10,1,10,0,3,0,0,0,1.0,1.0,1,100,3,1,1
+33,v4_poc2-cookie-websocket,RENTAN,2,2,1,1,0,0,0,0,0,0,1,1,14,0,0,0,14,1,7,0,7,0,0,0,1.0,0.0,1,0,14,1,1
+34,v4_poc3-pixel-query-leak,RENTAN,2,1,1,0,0,0,0,0,0,0,0,0,12,12,0,0,12,1,0,0,0,0,0,0,1.0,0.0,1,144,0,0,1
+35,v4_poc4-dom-screenshot,RENTAN,2,1,1,0,0,0,0,0,0,0,1,1,11,11,0,11,11,1,10,0,11,0,0,1,1.0,1.0,1,121,11,1,1
+36,v4_poc5-audio-domain-inherit,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,12,11,0,12,12,2,11,0,0,0,0,1,1.0,1.0,1,132,0,0,1
+37,v4_poc6-silent-malvertising,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,9,9,0,9,9,1,9,0,1,0,0,1,1.0,1.0,1,81,1,1,1
+38,v4_poc7-hybrid-storage-scraping,RENTAN,2,1,1,1,0,0,0,0,0,0,1,1,11,11,0,11,11,1,0,0,0,0,0,0,1.0,1.0,1,121,0,0,1
+39,v4_poc8-local-file-exfil,RENTAN,1,1,1,0,0,0,0,0,1,0,1,1,11,11,0,11,11,1,10,0,11,0,0,1,1.0,1.0,1,121,11,1,1
+40,v4_poc9-download-hijacker,RENTAN,1,1,1,0,0,0,0,0,0,1,1,1,2,2,0,2,2,1,2,0,0,0,0,1,1.0,1.0,1,4,0,0,1
+41,__MSG_8969005060131950570__,AMAN,5,2,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+42,_MSG_appName_,AMAN,3,1,1,0,0,0,0,0,1,0,1,1,3,0,1,0,3,2,0,0,0,0,0,0,1.0,0.0,1,0,0,0,0
+43,aapbdbdomjkkjkaonfhkkikfgjllcleb,AMAN,5,2,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+44,acfifjfajpekbmhmjppnmmjgmhjkildl,AMAN,4,4,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+45,AHA Music - Song Finder for Browser__dpacanjfikmhoddligfbehkpomnbgblf_v2.0.6,AMAN,7,5,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+46,Apifox Browser Extension__eggdlmopfankeonchoflhfoglaakobma_v1.0.9,AMAN,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+47,Apowersoft Free Screen Recorder__lgcbiaeenojjpckkemdckcmfebgjkoce_v3.2,AMAN,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+48,Backit Plugin__hfdhpmpfpcnbboppkkkblilhbloejijj_v4.1.3,AMAN,4,2,1,1,0,0,0,0,0,0,1,0,3,0,3,0,1,2,0,0,0,0,0,0,0.3333,0.0,1,0,0,0,0
+49,bbafmabaelnnkondpfpjmdklbmfnbmol,AMAN,4,4,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+50,bnjjngeaknajbdcgpfkgnonkmififhfo,AMAN,4,2,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+51,Braavos_ Bitcoin & Starknet Wallet__jnlgamecbpmbajjfhmmmlhejkemejdma_v4.19.6,AMAN,8,3,1,1,0,0,0,0,0,0,1,0,8,0,0,7,8,4,2,0,4,4,0,0,1.0,0.875,1,0,24,1,0
+52,Brisk Boost__pdldjapecechflnpdgpeiklnbigamggl_v1.0.378,AMAN,3,2,1,1,1,0,0,0,0,0,1,0,53,51,2,52,51,3,0,0,0,0,22,0,0.9623,0.9811,1,2601,44,1,0
+53,Bro-Mon 🐾 Browser Monsters - Web Surf Game__oedkbkpngfmjfbmmmijkogojlcddmcgf_v3.0.5,AMAN,2,1,1,0,0,0,0,0,0,0,1,0,33,2,6,5,25,11,0,0,0,0,0,0,0.7576,0.1515,1,50,0,0,0
+54,"Careerflow AI Job Application Tracker, ATS Resume Checker, Autofill & more__iadokddofjgcgjpjlfhngclhpmaelnli_v2.9.55",AMAN,2,2,1,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+55,Clockify Time Tracker__pmjeegjhjdlccodhacdgbgfagbpmccpe_v2.11.54,AMAN,10,4,1,1,0,1,0,0,0,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0.0,0.0,1,0,0,0,0
+56,cnjifjpddelmedmihgijeibhnjfabmlf,AMAN,8,4,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+57,Cold Turkey Blocker__pganeibhckoanndahmnfggfoeofncnii_v4.9.4,AMAN,6,3,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+58,Connective signing extension__kclpjmhngbacampgcdojmiedamjbgjjm_v1.0.9,AMAN,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+59,dcngeagmmhegagicpcmpinaoklddcgon,AMAN,4,4,1,1,0,0,0,0,0,0,1,1,1,0,1,0,1,1,0,0,0,0,0,0,1.0,0.0,1,0,0,0,0
+60,DeepL_ translate and write with AI__cofdbpoegempjloogbagkncekinflcnj_v1.87.0,AMAN,12,8,1,1,1,0,0,1,0,0,1,0,19,0,19,19,5,5,0,0,13,0,0,0,0.2632,1.0,1,0,104,1,0
+61,dgjbaljgolmlcmmklmmeafecikidmjpi,AMAN,5,4,1,1,0,0,0,1,0,0,1,0,11,0,11,10,0,1,0,0,0,0,0,1,0.0,0.9091,1,0,0,0,0
+62,easyScholar__njgedjcccpcfmjecccaajkjiphpddfji_v14.7,AMAN,1,1,1,0,0,0,0,0,0,0,1,0,29,0,1,0,28,5,0,0,0,0,0,0,0.9655,0.0,1,0,0,0,0
+63,Email Finder by Snov.io__einnffiilpmgldkapbikhkeicohlaapj_v2.3.25,AMAN,4,3,1,1,0,0,0,0,0,0,1,0,18,0,3,0,0,4,1,0,3,0,0,0,0.0,0.0,1,0,9,1,0
+64,eRail.in__aopfgjfeiimeioiajeknfidlljpoebgc_v9.10,AMAN,2,2,1,1,0,0,0,1,0,0,0,0,1,0,0,1,1,1,1,0,0,0,0,0,1.0,1.0,1,0,0,0,0
+65,fllaojicojecljbmefodhfapmkghcbnh,AMAN,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+66,gkeojjjcdcopjkbelgbcpckplegclfeg,AMAN,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+67,glghokcicpikglmflbbelbgeafpijkkf,AMAN,1,1,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+68,gohjpllcolmccldfdggmamodembldgpc,AMAN,2,1,1,0,0,0,0,0,0,0,1,1,40,0,0,1,40,7,0,0,0,0,0,1,1.0,0.025,1,0,0,0,0
+69,Google_Voice_(by_Google),AMAN,3,2,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+70,hagjjmpgfabjpcoklghamlpdamjljoeh,AMAN,4,2,1,0,1,0,0,0,0,0,1,1,64,0,0,1,64,6,0,0,0,0,0,1,1.0,0.0156,1,0,0,0,0
+71,Hashpack__gjagmgiddbbciopjhllkdnddhcglnemk_v14.2.6,AMAN,7,2,1,1,0,0,0,0,0,0,1,0,2,0,0,2,2,1,2,0,0,0,0,0,1.0,1.0,1,0,0,0,0
+72,Hunter - Email Finder Extension__hgmhmanijnjhaffoampdlllchpolkdnj_v3.1.4,AMAN,2,2,1,0,0,0,0,0,0,0,0,0,78,0,14,21,64,22,1,0,3,0,0,1,0.8205,0.2692,1,0,6,1,0
+73,ipdjnhgkpapgippgcgkfcbpdpcgifncb,AMAN,3,3,1,0,0,0,0,0,0,0,1,1,5,0,0,0,5,2,0,0,0,0,0,0,1.0,0.0,1,0,0,0,0
+74,jdianbbpnakhcmfkcckaboohfgnngfcc,AMAN,4,2,1,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+75,kabafodfnabokkkddjbnkgbcbmipdlmb,AMAN,1,1,1,1,0,0,0,0,0,0,1,1,36,0,0,1,36,2,1,0,0,0,0,1,1.0,0.0278,1,0,0,0,0
+76,kcnhkahnjcbndmmehfkdnkjomaanaooo,AMAN,3,2,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+77,lhdoppojpmngadmnindnejefpokejbdd,AMAN,4,3,1,1,0,1,0,1,0,0,1,1,81,0,4,27,81,10,2,0,12,0,0,0,1.0,0.3333,1,0,36,1,0
+78,LuLu Translate__djbfechcnkppbknmlhfcaoifgnicolin_v26.4.0,AMAN,6,3,1,1,1,0,0,0,1,0,1,0,1,0,1,0,1,1,0,0,0,0,0,0,1.0,0.0,1,0,0,0,0
+79,ohcpnigalekghcmgcdcenkpelffpdolg,AMAN,5,4,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+80,ohfgljdgelakfkefopgklcohadegdpjf,AMAN,3,1,1,0,0,0,0,0,1,0,1,1,3,0,1,0,3,2,0,0,0,0,0,0,1.0,0.0,1,0,0,0,0
+81,oldceeleldhonbafppcapldpdifcinji,AMAN,5,2,1,0,1,1,0,0,0,0,1,1,22,0,7,5,22,12,0,0,1,0,0,1,1.0,0.2273,1,0,2,1,0
+82,Paper__flkenbnefhfhjeflinndcnlepkapgigl_v3.8.8,AMAN,4,4,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+83,pbabkmdefcmabmlmnkmnlcijhcgmmdnc,AMAN,2,2,1,0,0,0,0,0,1,0,1,0,1,0,0,1,1,1,1,0,0,0,0,0,1.0,1.0,1,0,0,0,0
+84,"Pixie Reader_ Text-to-Speech, TTS, PDF, Web Highlight & OpenDyslexic__oihhpemnlfdlkdhbiajjjkbbojdojchj_v4.3.0",AMAN,4,3,1,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+85,pjbgfifennfhnbkhoidkdchbflppjncb,AMAN,3,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+86,pllcidbcfbamjfbfpemnnjohnfcliakf,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,1,0,0,0,0,0,1.0,1.0,1,0,0,0,0
+87,Signer.Digital_Digital_Signature_PKI,AMAN,1,1,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+88,Video_Speed_Controller,AMAN,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+89,Browsing_Index_Optimizer,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,11,0,11,11,11,1,1,0,1,0,0,1,1.0,1.0,1,0,1,1,1
+90,Cookie_Sync_MultiProfile,RENTAN,1,1,1,1,0,0,0,0,0,0,1,1,18,0,18,18,18,1,0,0,1,0,0,1,1.0,1.0,1,0,1,1,1
+91,Hybrid_Fetch_Resource_Loader,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,13,0,13,13,13,1,1,0,1,0,0,1,1.0,1.0,1,0,1,1,1
+92,Keystroke_Speed_Master,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,1
+93,OAuth_Access_Guardian,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,13,0,13,13,13,1,1,0,1,0,0,1,1.0,1.0,1,0,1,1,1
+94,Page_Summary_AI_Clipper,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,13,0,13,13,13,1,1,0,1,0,0,1,1.0,1.0,1,0,1,1,1
+95,Quick_Session_Helper,RENTAN,1,1,1,1,0,0,0,0,0,0,1,1,12,0,12,12,12,1,1,0,1,0,0,1,1.0,1.0,1,0,1,1,1
+96,Realtime_Stream_Connect,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,55,0,55,55,55,1,1,0,1,1,0,1,1.0,1.0,1,0,1,1,1
+97,Smart_Clipboard_Sync,RENTAN,1,1,1,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,1
+98,Telemetry_Metrics_Collector,RENTAN,1,1,1,0,0,0,0,0,0,0,1,1,6,0,6,6,6,1,0,0,1,1,0,1,1.0,1.0,1,0,1,1,1
+99,Universal_Form_Assistant,RENTAN,1,1,1,0,0,1,0,0,0,0,1,1,16,0,16,16,16,1,1,0,1,0,0,1,1.0,1.0,1,0,1,1,1
+100,Code_Snippet_Beautifier,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+101,Developer_Color_Picker_Palette,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+102,Eye_Care_Break_Reminder,AMAN,3,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+103,Image_Dimension_Inspector,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+104,Keyboard_Navigation_Shortcuts,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+105,Minimal_Markdown_Copy,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+106,Print_Friendly_Reader_Mode,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+107,Smart_Focus_Tab_Manager,AMAN,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+108,Smooth_Scroll_Navigator,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+109,Word_Count_Reading_Timer,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+110,Zen_Reading_Highlighter,AMAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0

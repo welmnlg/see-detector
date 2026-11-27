@@ -1,0 +1,19 @@
+extension_id,name,version,risk_level,risk_level_id,risk_score,see_categories,permissions_count,sensitive_perms_count,http_api_total,external_domains,has_wildcard_cs,analyzed_at
+boapjdphamdkfjfdibbdpcemcdncfhjf,"GradeTransferer - Transfer, Scale & Sort Grades | Save Time, Reduce Errors",3.2.0,HIGH,RENTAN,95,"UReq,UProf,CE,HH",5,4,43,17,True,2026-10-08T17:29:05
+cdnapgfjopgaggbmfgbiinmmbdcglnam,OpenDyslexic for Chrome,2026.7.29,MEDIUM,MENENGAH,35,LF,2,2,0,11,True,2026-10-08T17:29:06
+Docusign eSignature for Chrome__blkboeaihdlecgdjjgkcabbacndbjibc_v4.4.27,Docusign eSignature for Chrome,4.4.27,HIGH,RENTAN,75,"UProf,LF,HH",3,2,11,7,True,2026-10-08T17:29:07
+DSers-Dropshipping Helper+Product Importer__mmanaflgaempokjfbeeabkadnkoidjam_v3.5.28,DSers-Dropship Helper+AliExpress Importer,3.5.29,HIGH,RENTAN,125,"UProf,CE,HH,FH",12,6,55,62,True,2026-10-08T17:29:32
+ekjhggmngmlemlalphejlafdmldloanb,TrustBuilder Backup,3.2.0,LOW,AMAN,10,UReq,4,3,2,0,True,2026-10-08T17:29:33
+gbbnddjfcllebfcnihfgmdplgaiejepc,Subscribe RSS Feeds in Feedly,1.6.0,LOW,AMAN,0,,2,1,0,3,True,2026-10-08T17:29:41
+gcplhmogdjioeaenmehmapbdonklmdnc,Fleeting Notes,0.11.2,HIGH,RENTAN,85,"UReq,UProf,LF,CLE",4,2,15,14,True,2026-10-08T17:29:45
+hmdmhilocobgohohpdpolmibjklfgkbi,Odoo Debug,5.1,LOW,AMAN,0,,1,1,0,0,True,2026-10-08T17:29:45
+ibkclpciafdglkjkcibmohobjkcfkaef,META SEO inspector,3.11.2,MEDIUM,MENENGAH,40,"UReq,UProf",3,2,7,22,True,2026-10-08T17:29:46
+kabafodfnabokkkddjbnkgbcbmipdlmb,"Tasks for Canvas – now supporting Blackboard, D2L Brightspace",1.6.4,HIGH,RENTAN,75,"UReq,UProf,CE",1,1,5,15,True,2026-10-08T17:29:47
+kicmpbbbloliabpbfkfcmflbmlcakeck,ClickFix Block,0.0.9.43,MEDIUM,MENENGAH,60,"UReq,UProf,CLE",2,2,2,3,True,2026-10-08T17:29:47
+lpfemeioodjbpieminkklglpmhlngfcn,WebChatGPT: Prompt library with web access,4.1.77,HIGH,RENTAN,85,"UProf,CE,HH",2,2,42,56,True,2026-10-08T17:29:53
+Merge PDF__odoekjadkpplgjhcnhbmfafpaigebgbg_v4.2,Merge PDF,4.2,MEDIUM,MENENGAH,45,"UProf,LF",0,0,4,3,True,2026-10-08T17:29:53
+mfcbionkkeneafiinickfojmcalhflgf,HTML Snipper,0.0.2,LOW,AMAN,0,,0,0,0,1,True,2026-10-08T17:29:53
+odfaaonbinobeomfaaepmjjhodelkkke,Porn Blocker,2.0.23,MEDIUM,MENENGAH,60,"UReq,UProf,HH",1,1,5,17,True,2026-10-08T17:29:54
+Prompt Genie_ ChatGPT automatic translator__lhkgpdljnlplgbkonflbhifackjhjmdj_v3.0.15,Prompt Genie: ChatGPT automatic translator,3.0.15,LOW,AMAN,20,UProf,0,0,17,37,True,2026-10-08T17:29:59
+Vercel__lahhiofdgnbcgmemekkmjnpifojdaelb_v1.4.1,Vercel,1.4.1,MEDIUM,MENENGAH,35,CE,3,2,2,6,True,2026-10-08T17:30:08
+WebChatGPT_ Prompt library with web access__lpfemeioodjbpieminkklglpmhlngfcn_v4.1.75,WebChatGPT: Prompt library with web access,4.1.75,HIGH,RENTAN,85,"UProf,CE,HH",2,2,42,56,True,2026-10-08T17:30:14

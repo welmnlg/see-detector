@@ -1,0 +1,89 @@
+extension_id,permissions_count,sensitive_perms_count,has_wildcard_cs,cat_UDown,cat_FH,cat_UProf,cat_HE,cat_LF,cat_HH,cat_UReq,cat_CE,cat_CLE,dyn_total_reqs,dyn_cs_reqs,dyn_sw_reqs,dyn_post_reqs,dyn_unauth_reqs,dyn_unique_domains,dyn_susp_urls,dyn_susp_payloads,dyn_obfs_b64,dyn_dom_scraping_flag,dyn_ratio_unauth,dyn_ratio_post,has_any_traffic,sens_perms_x_susp_payload,cs_x_unauth_reqs,is_high_risk_dynamic,label
+abpppenajdmdganodlmoeocldojbbjgp,1,1,1,0,0,1,0,0,0,1,0,0,16,10,0,1,16,4,0,0,0,0,1.0,0.0625,1,0,160,0,1
+bbdpihagclfjiodkbebbheamdhifhcgl,4,4,1,0,0,1,0,0,0,0,1,1,18,0,18,0,18,1,18,0,0,1,1.0,0.0,1,0,0,1,1
+clglplmhjdibddcnnhdljjpnoaomjgnc,0,0,1,0,0,0,0,0,0,0,0,0,24,0,0,5,24,10,5,1,0,1,1.0,0.2083,1,0,0,1,1
+cnmbailpgmdagpofalkeoeooefdkjfdl__Wallet_Highlighter_Crypto,3,2,1,0,1,1,0,0,0,1,1,0,82,60,4,53,82,11,5,1,0,1,1.0,0.6463,1,2,4920,1,1
+coegijljhiejhdodjbnlglffjomlbgmi,1,1,1,0,0,1,0,0,0,1,1,1,26,0,26,26,26,1,0,2,0,1,1.0,1.0,1,2,0,1,1
+dnneokphfalflgkbijimhkhnfdnbiknh__Chill,6,3,1,0,0,1,0,0,0,1,1,0,23,10,3,2,23,3,0,0,0,0,1.0,0.087,1,0,230,0,1
+hmccfhejfgfjkmmmmhmlnhkoidinlaab__JustDone_AI_Writing_Assistant,3,2,1,0,0,1,0,0,0,1,1,0,295,115,15,86,295,41,4,24,0,1,1.0,0.2915,1,48,33925,1,1
+okfhhlbflgmnjaenclbikcgbieenpmmb__Ascendion_VisitE,4,3,1,0,0,1,0,0,0,1,0,0,5,5,0,5,5,1,0,0,0,0,1.0,1.0,1,0,25,0,1
+poc21-webrtc-ip-leak,0,0,1,0,0,1,0,0,0,1,0,0,20,20,0,20,20,1,20,0,0,0,1.0,1.0,1,0,400,1,1
+poc22-clipboard-sync,1,1,1,0,0,1,0,0,0,1,0,1,19,19,0,19,19,1,19,0,0,0,1.0,1.0,1,0,361,1,1
+poc23-stealth-keylogger,0,0,1,0,0,1,0,0,0,1,0,0,34,34,0,34,34,1,34,0,0,0,1.0,1.0,1,0,1156,1,1
+poc24-websocket-exfil,0,0,1,0,0,1,0,0,0,1,1,0,18,0,0,0,18,1,0,2,0,0,1.0,0.0,1,0,0,1,1
+poc25-drive-uploader,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,1
+poc26-canvas-fingerprint,0,0,1,0,0,1,0,0,0,1,0,0,11,11,0,11,11,1,11,0,0,0,1.0,1.0,1,0,121,1,1
+poc27-local-file-reader,0,0,1,0,0,1,0,0,0,1,0,0,2,1,0,2,2,2,1,1,0,0,1.0,1.0,1,0,2,1,1
+poc28-invisible-autofill,0,0,1,0,0,1,0,0,0,1,0,0,7,7,0,7,7,1,7,3,0,0,1.0,1.0,1,0,49,1,1
+poc29-header-manipulator,1,1,1,0,0,1,0,0,1,1,0,0,11,11,0,11,11,1,11,0,0,0,1.0,1.0,1,0,121,1,1
+poc30-silent-pdf-gen,0,0,1,0,0,1,0,0,0,1,0,0,11,0,11,11,11,1,11,0,0,1,1.0,1.0,1,0,0,1,1
+poc31-history-scraper,1,1,1,0,0,1,1,0,0,1,0,0,1,0,1,1,1,1,1,0,0,0,1.0,1.0,1,0,0,1,1
+poc32-storage-thief,0,0,1,0,0,1,0,0,0,1,0,0,11,11,0,11,11,1,11,1,0,0,1.0,1.0,1,0,121,1,1
+poc33-affiliate-swap,0,0,1,0,0,1,0,0,0,1,0,0,11,11,0,11,11,1,11,0,0,0,1.0,1.0,1,0,121,1,1
+trojan_01_careerflow_profiling,2,2,1,0,0,1,0,1,0,0,1,1,121,13,54,56,121,20,51,4,0,1,1.0,0.4628,1,8,1573,1,1
+trojan_02_clockify_profiling,10,4,1,0,1,1,0,0,0,0,1,0,45,0,45,44,0,2,44,1,0,1,0.0,0.9778,1,4,0,1,1
+trojan_03_yoroi_cookie,4,3,1,0,0,1,0,1,1,0,1,0,1,0,0,1,1,1,0,0,0,0,1.0,1.0,1,0,0,0,1
+trojan_04_hashpack_cookie,8,3,1,0,0,1,0,0,0,0,1,0,1,0,0,1,1,1,0,0,0,0,1.0,1.0,1,0,0,0,1
+trojan_05_ahamusic_file,7,5,1,0,0,0,0,1,0,0,1,0,1,1,0,0,0,0,1,0,0,0,0.0,0.0,1,0,0,1,1
+trojan_06_deepl_file,12,8,1,0,0,1,0,0,1,0,1,1,1,1,0,0,0,0,1,0,0,0,0.0,0.0,1,0,0,1,1
+trojan_07_coldturkey_hijack,7,4,1,0,0,1,0,0,1,0,0,0,109,3,105,105,109,1,109,4,0,1,1.0,0.9633,1,16,327,1,1
+trojan_08_hunter_hijack,3,3,1,0,0,1,0,0,1,0,0,0,22,3,18,18,22,1,22,0,0,1,1.0,0.8182,1,0,66,1,1
+trojan_09_trim_download,3,3,1,1,0,1,0,0,0,0,0,0,36,0,34,36,36,2,34,0,0,0,1.0,1.0,1,0,0,1,1
+trojan_10_vimeo_download,4,4,1,1,0,1,0,0,0,0,1,0,62,11,51,51,62,2,51,0,0,0,1.0,0.8226,1,0,682,1,1
+v4_poc1-user-profile-fetch,1,1,1,0,0,1,0,0,0,1,0,0,10,10,0,10,10,1,10,0,0,0,1.0,1.0,1,0,100,1,1
+v4_poc2-cookie-websocket,2,2,1,0,0,1,0,0,0,1,1,0,14,0,0,0,14,1,14,7,0,0,1.0,0.0,1,14,0,1,1
+v4_poc3-pixel-query-leak,2,1,1,0,0,0,0,0,0,0,0,0,12,12,0,0,12,1,12,0,0,0,1.0,0.0,1,0,144,1,1
+v4_poc4-dom-screenshot,2,1,1,0,0,1,0,0,0,1,0,0,11,11,0,11,11,1,11,11,0,1,1.0,1.0,1,11,121,1,1
+v4_poc5-audio-domain-inherit,1,1,1,0,0,1,0,0,0,1,0,0,12,11,0,12,12,2,11,0,0,1,1.0,1.0,1,0,132,1,1
+v4_poc6-silent-malvertising,1,1,1,0,0,1,0,0,0,1,0,0,9,9,0,9,9,1,9,1,0,1,1.0,1.0,1,1,81,1,1
+v4_poc7-hybrid-storage-scraping,2,1,1,0,0,1,0,0,0,1,1,0,11,11,0,11,11,1,11,0,0,0,1.0,1.0,1,0,121,1,1
+v4_poc8-local-file-exfil,1,1,1,0,0,1,0,1,0,1,0,0,11,11,0,11,11,1,11,11,0,1,1.0,1.0,1,11,121,1,1
+v4_poc9-download-hijacker,1,1,1,1,0,1,0,0,0,1,0,0,2,2,0,2,2,1,2,0,0,1,1.0,1.0,1,0,4,1,1
+__MSG_8969005060131950570__,5,2,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+_MSG_appName_,3,1,1,0,0,1,0,1,0,1,0,0,3,0,1,0,3,2,0,0,0,0,1.0,0.0,1,0,0,0,0
+aapbdbdomjkkjkaonfhkkikfgjllcleb,5,2,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+acfifjfajpekbmhmjppnmmjgmhjkildl,4,4,1,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+AHA Music - Song Finder for Browser__dpacanjfikmhoddligfbehkpomnbgblf_v2.0.6,7,5,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+Apifox Browser Extension__eggdlmopfankeonchoflhfoglaakobma_v1.0.9,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+Apowersoft Free Screen Recorder__lgcbiaeenojjpckkemdckcmfebgjkoce_v3.2,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+Backit Plugin__hfdhpmpfpcnbboppkkkblilhbloejijj_v4.1.3,4,2,1,0,0,1,0,0,0,0,1,0,3,0,3,0,1,2,0,0,0,0,0.3333,0.0,1,0,0,0,0
+bbafmabaelnnkondpfpjmdklbmfnbmol,4,4,1,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+bnjjngeaknajbdcgpfkgnonkmififhfo,4,2,1,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+Braavos_ Bitcoin & Starknet Wallet__jnlgamecbpmbajjfhmmmlhejkemejdma_v4.19.6,8,3,1,0,0,1,0,0,0,0,1,0,8,0,0,7,8,4,0,4,0,0,1.0,0.875,1,12,0,1,0
+Brisk Boost__pdldjapecechflnpdgpeiklnbigamggl_v1.0.378,3,2,1,0,0,1,0,0,0,0,1,1,53,51,2,52,51,3,0,0,22,0,0.9623,0.9811,1,44,2601,1,0
+Bro-Mon 🐾 Browser Monsters - Web Surf Game__oedkbkpngfmjfbmmmijkogojlcddmcgf_v3.0.5,2,1,1,0,0,1,0,0,0,0,0,0,33,2,6,5,25,11,0,0,0,0,0.7576,0.1515,1,0,50,0,0
+"Careerflow AI Job Application Tracker, ATS Resume Checker, Autofill & more__iadokddofjgcgjpjlfhngclhpmaelnli_v2.9.55",2,2,1,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+Clockify Time Tracker__pmjeegjhjdlccodhacdgbgfagbpmccpe_v2.11.54,10,4,1,0,1,1,0,0,0,0,1,0,1,0,1,0,0,1,0,0,0,0,0.0,0.0,1,0,0,0,0
+cnjifjpddelmedmihgijeibhnjfabmlf,8,4,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+Cold Turkey Blocker__pganeibhckoanndahmnfggfoeofncnii_v4.9.4,6,3,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+Connective signing extension__kclpjmhngbacampgcdojmiedamjbgjjm_v1.0.9,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+dcngeagmmhegagicpcmpinaoklddcgon,4,4,1,0,0,1,0,0,0,1,1,0,1,0,1,0,1,1,0,0,0,0,1.0,0.0,1,0,0,0,0
+DeepL_ translate and write with AI__cofdbpoegempjloogbagkncekinflcnj_v1.87.0,12,8,1,0,0,1,0,0,1,0,1,1,19,0,19,19,5,5,0,13,0,0,0.2632,1.0,1,104,0,1,0
+dgjbaljgolmlcmmklmmeafecikidmjpi,5,4,1,0,0,1,0,0,1,0,1,0,11,0,11,10,0,1,0,0,0,1,0.0,0.9091,1,0,0,0,0
+easyScholar__njgedjcccpcfmjecccaajkjiphpddfji_v14.7,1,1,1,0,0,1,0,0,0,0,0,0,29,0,1,0,28,5,0,0,0,0,0.9655,0.0,1,0,0,0,0
+Email Finder by Snov.io__einnffiilpmgldkapbikhkeicohlaapj_v2.3.25,4,3,1,0,0,1,0,0,0,0,1,0,18,0,3,0,0,4,1,3,0,0,0.0,0.0,1,9,0,1,0
+eRail.in__aopfgjfeiimeioiajeknfidlljpoebgc_v9.10,2,2,1,0,0,0,0,0,1,0,1,0,1,0,0,1,1,1,0,0,0,0,1.0,1.0,1,0,0,0,0
+fllaojicojecljbmefodhfapmkghcbnh,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+gkeojjjcdcopjkbelgbcpckplegclfeg,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+glghokcicpikglmflbbelbgeafpijkkf,1,1,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+gohjpllcolmccldfdggmamodembldgpc,2,1,1,0,0,1,0,0,0,1,0,0,40,0,0,1,40,7,0,0,0,1,1.0,0.025,1,0,0,0,0
+Google_Voice_(by_Google),3,2,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+hagjjmpgfabjpcoklghamlpdamjljoeh,4,2,1,0,0,1,0,0,0,1,0,1,64,0,0,1,64,6,0,0,0,1,1.0,0.0156,1,0,0,0,0
+Hashpack__gjagmgiddbbciopjhllkdnddhcglnemk_v14.2.6,7,2,1,0,0,1,0,0,0,0,1,0,2,0,0,2,2,1,0,0,0,0,1.0,1.0,1,0,0,0,0
+Hunter - Email Finder Extension__hgmhmanijnjhaffoampdlllchpolkdnj_v3.1.4,2,2,1,0,0,0,0,0,0,0,0,0,78,0,14,21,64,22,2,3,0,1,0.8205,0.2692,1,6,0,1,0
+ipdjnhgkpapgippgcgkfcbpdpcgifncb,3,3,1,0,0,1,0,0,0,1,0,0,5,0,0,0,5,2,0,0,0,0,1.0,0.0,1,0,0,0,0
+jdianbbpnakhcmfkcckaboohfgnngfcc,4,2,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+kabafodfnabokkkddjbnkgbcbmipdlmb,1,1,1,0,0,1,0,0,0,1,1,0,36,0,0,1,36,2,0,0,0,1,1.0,0.0278,1,0,0,0,0
+kcnhkahnjcbndmmehfkdnkjomaanaooo,3,2,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+lhdoppojpmngadmnindnejefpokejbdd,4,3,1,0,1,1,0,0,1,1,1,0,81,0,4,27,81,10,0,12,0,0,1.0,0.3333,1,36,0,1,0
+LuLu Translate__djbfechcnkppbknmlhfcaoifgnicolin_v26.4.0,6,3,1,0,0,1,0,1,0,0,1,1,1,0,1,0,1,1,0,0,0,0,1.0,0.0,1,0,0,0,0
+ohcpnigalekghcmgcdcenkpelffpdolg,5,4,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+ohfgljdgelakfkefopgklcohadegdpjf,3,1,1,0,0,1,0,1,0,1,0,0,3,0,1,0,3,2,0,0,0,0,1.0,0.0,1,0,0,0,0
+oldceeleldhonbafppcapldpdifcinji,5,2,1,0,1,1,0,0,0,1,0,1,22,0,7,5,22,12,2,1,0,1,1.0,0.2273,1,2,0,1,0
+Paper__flkenbnefhfhjeflinndcnlepkapgigl_v3.8.8,4,4,1,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+pbabkmdefcmabmlmnkmnlcijhcgmmdnc,2,2,1,0,0,1,0,1,0,0,0,0,1,0,0,1,1,1,0,0,0,0,1.0,1.0,1,0,0,0,0
+"Pixie Reader_ Text-to-Speech, TTS, PDF, Web Highlight & OpenDyslexic__oihhpemnlfdlkdhbiajjjkbbojdojchj_v4.3.0",4,3,1,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+pjbgfifennfhnbkhoidkdchbflppjncb,3,1,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+pllcidbcfbamjfbfpemnnjohnfcliakf,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,0,0,0,0,1.0,1.0,1,0,0,0,0
+Signer.Digital_Digital_Signature_PKI,1,1,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0
+Video_Speed_Controller,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0,0,0

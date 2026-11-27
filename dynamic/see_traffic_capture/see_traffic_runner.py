@@ -79,10 +79,10 @@ def resolve_localization(ext_dir: str, value: str) -> str:
 
 # Well-known infrastructure domains (not suspicious by themselves)
 INFRASTRUCTURE_DOMAINS = {
-    "google.com", "googleapis.com", "gstatic.com", "googleusercontent.com",
+    "google.com", "googleapis.com", "gstatic.com", "googleusercontent.com", "withgoogle.com",
     "google-analytics.com", "googletagmanager.com", "googlesyndication.com",
     "facebook.com", "fbcdn.net", "facebook.net", "fb.com", "fbsbx.com",
-    "linkedin.com", "licdn.com",
+    "linkedin.com", "licdn.com", "ns1p.net",
     "cloudflare.com", "cdnjs.cloudflare.com", "cdn.jsdelivr.net",
     "unpkg.com", "bootstrapcdn.com",
     "youtube.com", "ytimg.com", "ggpht.com",

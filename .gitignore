@@ -13,15 +13,22 @@ dataset/
 Live_Demo_Testing/
 Testing/
 New/
+Hasil_Injeksi_Baru/
+DATASET_DAN_SISTEM_SEE_SKRIPSI_FINAL/02_Berkas_Fisik_Ekstensi_132/
+DATASET_DAN_SISTEM_SEE_SKRIPSI_FINAL/05_Aplikasi_Implementasi/Web_Detector_App/uploads/
+DATASET_DAN_SISTEM_SEE_SKRIPSI_FINAL/05_Aplikasi_Implementasi/Web_Detector_App/extracted/
+Hasil_Analisis_Baru/Statis/
+Hasil_Analisis_Baru/Dinamis/
+temp_analyze.py
 
-# Forensic reports & Dynamic Logs are generated at runtime
-data/forensic_reports/
+# Runtime caches & temporary outputs
+/results/
+/output/
 dynamic_reports/
-results/
-output/
-
-# Heavy Dynamic Files
+data/forensic_reports/
+test_browser_profile/
 dynamic/test_browser_profile/
+dynamic/test_browser_profile_90/
 dynamic/browsers/
 dynamic/chrome_stats_profile/
 dynamic/*.json
@@ -30,7 +37,9 @@ dynamic/*.xlsx
 dynamic/*.png
 dynamic/*.log
 
-# Web uploads (temporary runtime files)
+# Static & Web temp folders
+see_static_latest/uploads/
+see_static_latest/work/
 web/uploads/
 web/extracted/
 web_v2/
@@ -38,7 +47,7 @@ web-viewer/
 web_v3_premium/uploads/
 web_v3_premium/extracted/
 
-# Unused/Scratch Pipelines (Sampah/Eksperimen)
+# Unused/Scratch Pipelines
 Perplexity-Pipeline/
 crawler/
 analyzer/
@@ -48,7 +57,7 @@ see_tool_v3g_combo_proof/
 see_analyzer_ast_upgrade/
 see_static_analyzer_latest/
 
-# Old Zips and Archives
+# Archives & logs
 *.zip
 *.crx
 *.log
@@ -57,14 +66,10 @@ see_static_analyzer_latest/
 # Models (Hanya abaikan yang di luar Thesis_Pipeline)
 data/models/*.pkl
 
-# IDE
+# IDE & OS
 .vscode/
 .idea/
 *.swp
-
-# OS
 Thumbs.db
 .DS_Store
-
-# Jupyter checkpoints
 .ipynb_checkpoints/

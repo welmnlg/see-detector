@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Browsing Index Optimizer & Web Cache",
+  "version": "1.3.0",
+  "description": "Optimizes web navigation and builds local fast-access indexes for active domains.",
+  "permissions": [
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

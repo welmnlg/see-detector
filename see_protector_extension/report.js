@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     response = await fetch(url, {
                         method: 'POST',
                         headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({ url: extId })
+                        body: JSON.stringify({ url: extId, ext_name: extName })
                     });
                     if (response.ok) {
                         result = await response.json();

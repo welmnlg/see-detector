@@ -1,0 +1,22 @@
+extension_id,name,version,risk_level,risk_level_id,risk_score,see_categories,permissions_count,sensitive_perms_count,http_api_total,external_domains,has_wildcard_cs,analyzed_at
+boapjdphamdkfjfdibbdpcemcdncfhjf,"GradeTransferer - Transfer, Scale & Sort Grades | Save Time, Reduce Errors",3.2.0,HIGH,RENTAN,95,"UReq,UProf,CE,HH",5,4,43,17,True,2026-10-09T23:20:21
+cdnapgfjopgaggbmfgbiinmmbdcglnam,OpenDyslexic for Chrome,2026.7.29,MEDIUM,MENENGAH,35,LF,2,2,0,11,True,2026-10-09T23:20:21
+Docusign eSignature for Chrome__blkboeaihdlecgdjjgkcabbacndbjibc_v4.4.27,Docusign eSignature for Chrome,4.4.27,HIGH,RENTAN,75,"UProf,LF,HH",3,2,11,7,True,2026-10-09T23:20:23
+DSers-Dropshipping Helper+Product Importer__mmanaflgaempokjfbeeabkadnkoidjam_v3.5.28,DSers-Dropship Helper+AliExpress Importer,3.5.29,HIGH,RENTAN,135,"UReq,UProf,CE,HH,FH",12,6,55,62,True,2026-10-09T23:20:49
+ekjhggmngmlemlalphejlafdmldloanb,TrustBuilder Backup,3.2.0,LOW,AMAN,10,UReq,4,3,2,0,True,2026-10-09T23:20:49
+Fatkun Batch Download Image__mojcdcedhidldcgaokbelcmffoaengkj_v20.11.57,Fatkun Batch Download Image,20.12.16,HIGH,RENTAN,200,"UProf,LF,CE,HH,UDown,CLE,FH",9,7,63,72,True,2026-10-09T23:20:57
+gbbnddjfcllebfcnihfgmdplgaiejepc,Subscribe RSS Feeds in Feedly,1.6.0,LOW,AMAN,0,,2,1,0,3,True,2026-10-09T23:20:57
+gcplhmogdjioeaenmehmapbdonklmdnc,Fleeting Notes,0.11.2,HIGH,RENTAN,85,"UReq,UProf,LF,CLE",4,2,15,14,True,2026-10-09T23:21:03
+hmdmhilocobgohohpdpolmibjklfgkbi,Odoo Debug,5.1,LOW,AMAN,0,,1,1,0,0,True,2026-10-09T23:21:03
+ibkclpciafdglkjkcibmohobjkcfkaef,META SEO inspector,3.11.2,MEDIUM,MENENGAH,40,"UReq,UProf",3,2,7,22,True,2026-10-09T23:21:04
+kabafodfnabokkkddjbnkgbcbmipdlmb,"Tasks for Canvas – now supporting Blackboard, D2L Brightspace",1.6.4,HIGH,RENTAN,75,"UReq,UProf,CE",1,1,5,15,True,2026-10-09T23:21:05
+kicmpbbbloliabpbfkfcmflbmlcakeck,ClickFix Block,0.0.9.43,MEDIUM,MENENGAH,60,"UReq,UProf,CLE",2,2,2,3,True,2026-10-09T23:21:05
+lpfemeioodjbpieminkklglpmhlngfcn,WebChatGPT: Prompt library with web access,4.1.77,HIGH,RENTAN,95,"UReq,UProf,CE,HH",2,2,42,56,True,2026-10-09T23:21:11
+Merge PDF__odoekjadkpplgjhcnhbmfafpaigebgbg_v4.2,Merge PDF,4.2,MEDIUM,MENENGAH,45,"UProf,LF",0,0,4,3,True,2026-10-09T23:21:11
+mfcbionkkeneafiinickfojmcalhflgf,HTML Snipper,0.0.2,LOW,AMAN,0,,0,0,0,1,True,2026-10-09T23:21:11
+odfaaonbinobeomfaaepmjjhodelkkke,Porn Blocker,2.0.23,MEDIUM,MENENGAH,60,"UReq,UProf,HH",1,1,5,17,True,2026-10-09T23:21:12
+Prompt Genie_ ChatGPT automatic translator__lhkgpdljnlplgbkonflbhifackjhjmdj_v3.0.15,Prompt Genie: ChatGPT automatic translator,3.0.15,LOW,AMAN,20,UProf,0,0,17,37,True,2026-10-09T23:21:17
+Scite__homifejhmckachdikhkgomachelakohh_v1.39.2,Scite,1.39.2,HIGH,RENTAN,80,"UProf,LF,HE",4,3,26,11,True,2026-10-09T23:21:19
+TripChipper (TravelArrow) - Travel Better__coplmfnphahpcknbchcehdikbdieognn_v10.0.4,TripChipper (TravelArrow) - Travel Better,10.0.4,HIGH,RENTAN,115,"UProf,LF,HH,FH",4,3,12,447,True,2026-10-09T23:21:27
+Vercel__lahhiofdgnbcgmemekkmjnpifojdaelb_v1.4.1,Vercel,1.4.1,MEDIUM,MENENGAH,35,CE,3,2,2,6,True,2026-10-09T23:21:27
+WebChatGPT_ Prompt library with web access__lpfemeioodjbpieminkklglpmhlngfcn_v4.1.75,WebChatGPT: Prompt library with web access,4.1.75,HIGH,RENTAN,95,"UReq,UProf,CE,HH",2,2,42,56,True,2026-10-09T23:21:33

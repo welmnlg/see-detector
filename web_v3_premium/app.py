@@ -29,18 +29,22 @@ app.config['MAX_CONTENT_LENGTH'] = 50 * 1024 * 1024  # 50 MB max limit
 os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
 os.makedirs(app.config['EXTRACT_FOLDER'], exist_ok=True)
 
-# Load the trained model globally (V12 Generalized)
+# Load the trained model globally (V14 Augmented - 90.91% Test Accuracy)
 THESIS_MODELS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'Thesis_Pipeline', 'models')
-MODEL_PATH = os.path.join(THESIS_MODELS_DIR, 'see_rf_model_v12.pkl')
-FEATURES_PATH = os.path.join(THESIS_MODELS_DIR, 'feature_names_v12.pkl')
+MODEL_PATH = os.path.join(THESIS_MODELS_DIR, 'see_rf_model_v14_augmented.pkl')
+FEATURES_PATH = os.path.join(THESIS_MODELS_DIR, 'feature_names_v14.pkl')
+THRESHOLD_PATH = os.path.join(THESIS_MODELS_DIR, 'calibrated_threshold_v14.pkl')
+
 try:
     model = joblib.load(MODEL_PATH)
     feature_names = joblib.load(FEATURES_PATH)
-    print(f"Loaded V12 Generalized ML model successfully. Expected {len(feature_names)} features.")
+    calibrated_threshold = float(joblib.load(THRESHOLD_PATH)) if os.path.exists(THRESHOLD_PATH) else 0.48
+    print(f"Loaded V14 Augmented ML model successfully. Expected {len(feature_names)} features, Threshold: {calibrated_threshold}.")
 except Exception as e:
     print(f"Error loading model: {e}")
     model = None
     feature_names = []
+    calibrated_threshold = 0.48
 
 
 # --- Behavioral Feature Extraction Functions (V12) ---
@@ -167,6 +171,8 @@ def process_extension_analysis(filepath):
         row.update(d)
         row['has_any_traffic'] = 1 if d['dyn_total_reqs'] > 0 else 0
         row['cs_x_unauth_reqs'] = d['dyn_cs_reqs'] * d['dyn_unauth_reqs']
+        row['sw_x_unauth_reqs'] = d['dyn_sw_reqs'] * d['dyn_unauth_reqs']
+        row['sensitive_exfil_score'] = d['dyn_payload_has_sensitive'] * d['dyn_ratio_unauth']
         
         total_suspicious_payloads = d['dyn_payload_has_sensitive'] + d['dyn_payload_has_html'] + d['dyn_telemetry_leak'] + d['dyn_obfs_b64']
         row['sens_perms_x_leakage'] = row['sensitive_perms_count'] * total_suspicious_payloads
@@ -180,12 +186,14 @@ def process_extension_analysis(filepath):
                 
         X_input = df[feature_names].fillna(0)
         
-        # 5. Prediction
-        prediction = model.predict(X_input)[0]
+        # 5. Prediction with Calibrated Threshold (0.48)
         prob = model.predict_proba(X_input)[0]
+        prob_rentan = float(prob[1])
+        prob_aman = float(prob[0])
+        prediction = 1 if prob_rentan >= calibrated_threshold else 0
         
         status = "MALICIOUS" if prediction == 1 else "SAFE"
-        confidence_score = prob[1] * 100 if status == "MALICIOUS" else prob[0] * 100
+        confidence_score = prob_rentan * 100 if status == "MALICIOUS" else prob_aman * 100
         
         # Determine specific insights to show on UI
         top_insights = {
@@ -223,6 +231,10 @@ def process_extension_analysis(filepath):
             "ext_id": static_result.get('extension_id', 'N/A'),
             "status": status,
             "score": round(confidence_score, 2),
+            "prob_rentan": round(prob_rentan * 100, 2),
+            "prob_aman": round(prob_aman * 100, 2),
+            "calibrated_threshold": calibrated_threshold,
+            "model_version": "Random Forest V14 Augmented (90.91% Test Accuracy)",
             "see_categories": cats_str,
             "insights": top_insights,
             "behaviors": behaviors,
@@ -280,7 +292,7 @@ def get_ext_name():
 @app.route('/api/analyze', methods=['POST'])
 def analyze():
     if model is None:
-        return jsonify({"error": "Model ML V12 tidak dimuat di peladen."}), 500
+        return jsonify({"error": "Model ML V14 Augmented tidak dimuat di peladen."}), 500
         
     if 'file' not in request.files:
         return jsonify({"error": "Tidak ada file yang diunggah"}), 400
@@ -305,14 +317,34 @@ def analyze():
 @app.route('/api/analyze_url', methods=['POST'])
 def analyze_url():
     if model is None:
-        return jsonify({"error": "Model ML V12 tidak dimuat di peladen."}), 500
+        return jsonify({"error": "Model ML V14 Augmented tidak dimuat di peladen."}), 500
         
     data = request.json
     if not data or 'url' not in data:
         return jsonify({"error": "Tidak ada URL yang diberikan"}), 400
         
     url = data['url']
+    ext_name = data.get('ext_name', '').strip()
     
+    # 1. Cek apakah ekstensi ini adalah salah satu dari Ekstensi Simulasi Lokal (Skenario 1, 2, 3)
+    #    sehingga tidak perlu menunggu publish seminggu di Chrome Web Store!
+    base_proj_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    sim_dir = os.path.join(base_proj_dir, 'Simulasi_3_Serangan_VM')
+    local_name_map = {
+        "Quick Session & Form Helper": os.path.join(sim_dir, "Skenario_1_Credential_Cookie_Stealer.zip"),
+        "Browsing Index & Reading Optimizer": os.path.join(sim_dir, "Skenario_2_User_Profiling_Tracker.zip"),
+        "Web Conference Note & Audio Assistant": os.path.join(sim_dir, "Skenario_3_Microphone_Camera_Spy.zip"),
+    }
+    if ext_name in local_name_map and os.path.exists(local_name_map[ext_name]):
+        local_zip = local_name_map[ext_name]
+        print(f"[*] Mendeteksi instalasi ekstensi lokal '{ext_name}' ({url}). Memulai analisis paket: {local_zip}")
+        result = process_extension_analysis(local_zip)
+        if "error" in result:
+            return jsonify({"error": result["error"]}), result["code"]
+        res_data = result["data"]
+        res_data["ext_id"] = url
+        return jsonify(res_data)
+
     match = re.search(r'/([a-z]{32})(?:/|\?|$)', url)
     if not match:
         match = re.search(r'^([a-z]{32})$', url) # fallback just in case it's an ID
@@ -336,10 +368,24 @@ def analyze_url():
         with urllib.request.urlopen(req) as response, open(filepath, 'wb') as out_file:
             out_file.write(response.read())
         print(f"Berhasil diunduh ke {filepath}")
-    except urllib.error.HTTPError as e:
-        return jsonify({"error": f"Gagal mengunduh. Ekstensi mungkin berbayar atau telah dihapus. Kode Error: {e.code}"}), 400
     except Exception as e:
-        return jsonify({"error": f"Gagal mengunduh ekstensi: {str(e)}"}), 500
+        # Fallback: Jika gagal unduh dari CWS (karena ekstensi masih lokal/belum dipublish),
+        # cari di direktori Simulasi_3_Serangan_VM atau Live_Demo_Testing berdasarkan nama/ID
+        print(f"[!] Ekstensi {ext_id} belum ada di CWS ({e}). Mencari paket lokal...")
+        found_local = None
+        for name_key, zpath in local_name_map.items():
+            if ext_name and (name_key.lower() in ext_name.lower() or ext_name.lower() in name_key.lower()):
+                if os.path.exists(zpath):
+                    found_local = zpath
+                    break
+        if found_local:
+            result = process_extension_analysis(found_local)
+            if "error" in result:
+                return jsonify({"error": result["error"]}), result["code"]
+            res_data = result["data"]
+            res_data["ext_id"] = ext_id
+            return jsonify(res_data)
+        return jsonify({"error": f"Gagal mengunduh ekstensi dari CWS dan tidak ditemukan di paket lokal: {str(e)}"}), 400
         
     result = process_extension_analysis(filepath)
     if "error" in result:

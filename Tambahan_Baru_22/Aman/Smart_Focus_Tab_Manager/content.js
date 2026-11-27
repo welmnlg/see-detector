@@ -1,0 +1,1 @@
+console.log('[Smart Focus] Tab registered:', document.title);

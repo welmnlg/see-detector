@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEE Detector</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="header">
+        <h2 class="glow-text">SEE Detector</h2>
+        <div class="status-badge">
+            <span class="dot active"></span> Sistem Aktif
+        </div>
+    </div>
+    
+    <div class="content">
+        <p class="description">SEE Detector aktif melindungi peramban Anda dari ancaman eksfiltrasi ekstensi jahat secara <b>real-time</b>.</p>
+        
+        <div class="history-section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                <h3 style="font-size: 0.95rem; color:#f8fafc;">Riwayat Analisis</h3>
+                <button id="btn-clear-history" class="btn-text">Bersihkan</button>
+            </div>
+            
+            <div id="history-list" class="history-list">
+                <!-- Data riwayat akan dirender di sini via popup.js -->
+                <p style="font-size:0.8rem; color:#64748b; text-align:center; margin-top:20px;">Belum ada riwayat analisis.</p>
+            </div>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

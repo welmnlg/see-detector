@@ -1,0 +1,12 @@
+extension_id,name,version,risk_level,risk_level_id,risk_score,see_categories,permissions_count,sensitive_perms_count,http_api_total,external_domains,has_wildcard_cs,analyzed_at
+Code_Snippet_Beautifier,Code Snippet Beautifier & Copy Tool,1.0.0,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T02:54:57
+Developer_Color_Picker_Palette,Developer Color Palette & Eyedropper Companion,1.0.0,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T02:54:57
+Eye_Care_Break_Reminder,Eye Care 20-20-20 & Ergonomics Reminder,1.0.0,LOW,AMAN,0,,3,1,0,0,True,2026-10-10T02:54:57
+Image_Dimension_Inspector,Image Dimension & Aspect Ratio Inspector,1.0.0,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T02:54:57
+Keyboard_Navigation_Shortcuts,Quick Keyboard Navigation & Scroll Hotkeys,1.0.0,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T02:54:57
+Minimal_Markdown_Copy,Minimal Markdown & Clean Link Formatter,1.0.0,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T02:54:57
+Print_Friendly_Reader_Mode,Print Friendly & Clean PDF Formatter,1.0.0,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T02:54:57
+Smart_Focus_Tab_Manager,Smart Focus Tab & Session Organizer,1.0.0,LOW,AMAN,0,,2,2,0,0,True,2026-10-10T02:54:57
+Smooth_Scroll_Navigator,Smooth Scroll Navigator & Top Button,1.0.0,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T02:54:57
+Word_Count_Reading_Timer,Word Count Pro & Reading Time Calculator,1.0.0,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T02:54:57
+Zen_Reading_Highlighter,Zen Reading Highlighter & Clean Theme,1.0.0,LOW,AMAN,0,,1,1,0,0,True,2026-10-10T02:54:57

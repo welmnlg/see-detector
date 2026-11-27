@@ -1,0 +1,1 @@
+console.log('[Word Count] Service worker active.');
